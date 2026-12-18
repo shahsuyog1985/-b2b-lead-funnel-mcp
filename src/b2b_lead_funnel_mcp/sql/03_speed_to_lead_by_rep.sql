@@ -25,8 +25,8 @@ per_rep AS (
     SUM(CASE WHEN first_contacted_at IS NOT NULL THEN 1 ELSE 0 END) AS leads_contacted,
     SUM(CASE WHEN minutes_to_first_touch <= 60 THEN 1 ELSE 0 END) AS touched_within_1h,
     SUM(CASE WHEN minutes_to_first_touch <= 1440 THEN 1 ELSE 0 END) AS touched_within_24h,
-    AVG(minutes_to_assign) AS avg_minutes_to_assign,
-    AVG(minutes_to_first_touch) AS avg_minutes_to_first_touch,
+    AVG(1.0 * minutes_to_assign) AS avg_minutes_to_assign,
+    AVG(1.0 * minutes_to_first_touch) AS avg_minutes_to_first_touch,
     SUM(CASE WHEN date_entered_mql IS NOT NULL THEN 1 ELSE 0 END) AS mqls,
     SUM(CASE WHEN date_entered_mql IS NOT NULL AND date_entered_sql IS NOT NULL THEN 1 ELSE 0 END) AS mqls_to_sql
   FROM assigned

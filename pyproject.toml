@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "b2b-lead-funnel-mcp"
 version = "0.1.0"
-description = "An MCP server for analyzing a synthetic HubSpot-style B2B lead funnel in DuckDB"
+description = "An MCP server for a synthetic B2B lead funnel: HubSpot -> Microsoft Fabric (or local DuckDB)"
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
@@ -17,13 +17,16 @@ dependencies = [
 
 [project.optional-dependencies]
 hubspot = ["requests>=2.31,<3"]
+fabric = ["deltalake>=1.0,<2", "pyarrow>=16", "azure-identity>=1.17,<2", "pyodbc>=5.1,<6"]
 charts = ["matplotlib>=3.8,<4"]
-dev = ["pytest>=8,<10", "requests>=2.31,<3"]
+dev = ["pytest>=8,<10", "requests>=2.31,<3", "deltalake>=1.0,<2", "pyarrow>=16", "pyodbc>=5.1,<6"]
 
 [project.scripts]
 b2b-lead-funnel-mcp = "b2b_lead_funnel_mcp.server:main"
 b2b-lead-funnel-generate = "b2b_lead_funnel_mcp.generate:main"
+b2b-lead-funnel-hubspot-seed = "b2b_lead_funnel_mcp.hubspot_seed:main"
 b2b-lead-funnel-hubspot-pull = "b2b_lead_funnel_mcp.hubspot:main"
+b2b-lead-funnel-fabric-load = "b2b_lead_funnel_mcp.fabric:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/b2b_lead_funnel_mcp"]

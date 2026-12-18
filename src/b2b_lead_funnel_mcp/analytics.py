@@ -1,4 +1,4 @@
-"""DuckDB-backed lead funnel analytics with validated, fixed queries.
+"""Lead funnel analytics with validated, fixed queries over a pluggable backend (DuckDB or Fabric).
 
 Every query lives in ``sql/`` as a numbered file. Callers can only pick a query by
 name and pass typed, validated parameters; no caller-supplied SQL is ever executed.
@@ -6,20 +6,13 @@ name and pass typed, validated parameters; no caller-supplied SQL is ever execut
 
 from __future__ import annotations
 
-import os
-import re
-import tempfile
 from datetime import date, datetime, timedelta
 from decimal import Decimal
-from importlib import resources
 from pathlib import Path
 from typing import Any
 
-import duckdb
+from .backends import TABLES, Backend, DuckDBBackend, backend_from_env, read_sql, resolve_data_dir
 
-from . import generate
-
-TABLES = ("owners", "companies", "contacts", "deals")
 CHANNELS = ("paid_search", "organic_search", "paid_social", "email",
             "referral", "direct", "trade_show", "outbound", "other")
 STALLED_STAGES = ("all", "mql", "sql", "opportunity")
@@ -32,13 +25,8 @@ QUERY_FILES = {
     "data_quality": "06_data_quality.sql",
 }
 MAX_LIMIT = 500
-_PARAM_RE = re.compile(r"\$([a-z_]+)")
-_REPO_DATA_DIR = Path(__file__).resolve().parents[2] / "data" / "synthetic"
-
-
-def read_sql(filename: str) -> str:
-    """Return the text of a packaged SQL file."""
-    return resources.files(__package__).joinpath("sql", filename).read_text(encoding="utf-8")
+__all__ = ["LeadFunnel", "read_sql", "resolve_data_dir", "validate_choice", "validate_date_range",
+           "validate_limit"]
 
 
 def _int_in_range(value: Any, name: str, low: int, high: int) -> int:
@@ -83,59 +71,34 @@ def _jsonable(value: Any) -> Any:
     return value
 
 
-def resolve_data_dir(data_dir: str | Path | None = None) -> Path:
-    """Pick the CSV folder: argument, then LEAD_FUNNEL_DATA_DIR, then the repo's synthetic data.
-
-    If none of those exist (e.g. an installed wheel), the synthetic data is generated
-    into a temporary folder using the fixed default seed.
-    """
-    chosen = data_dir or os.getenv("LEAD_FUNNEL_DATA_DIR")
-    if chosen:
-        path = Path(chosen)
-        missing = [t for t in TABLES if not (path / f"{t}.csv").is_file()]
-        if missing:
-            raise ValueError(f"Data folder {path} is missing: {', '.join(m + '.csv' for m in missing)}")
-        return path
-    if all((_REPO_DATA_DIR / f"{t}.csv").is_file() for t in TABLES):
-        return _REPO_DATA_DIR
-    tmp = Path(tempfile.mkdtemp(prefix="lead_funnel_"))
-    generate.write_csvs(generate.generate(), tmp)
-    return tmp
+def _as_date(value: Any) -> date:
+    return value.date() if isinstance(value, datetime) else value
 
 
 class LeadFunnel:
-    """Load the CRM extract into an in-memory DuckDB and run the fixed analyses."""
+    """Run the fixed analyses against a backend (local DuckDB by default, or Fabric)."""
 
-    def __init__(self, data_dir: str | Path | None = None) -> None:
-        self.data_dir = resolve_data_dir(data_dir)
-        self.con = duckdb.connect(":memory:")
-        self.con.execute(read_sql("00_schema.sql"))
-        for table in TABLES:
-            csv_path = str(self.data_dir / f"{table}.csv")
-            # COPY into the typed tables; empty CSV cells load as NULL.
-            self.con.execute(f"COPY {table} FROM '{csv_path.replace(chr(39), chr(39) * 2)}' (HEADER)")
-        row = self.con.execute(
+    def __init__(self, data_dir: str | Path | None = None, backend: Backend | None = None) -> None:
+        if backend is None:
+            backend = DuckDBBackend(data_dir) if data_dir else backend_from_env()
+        self.backend = backend
+        _, rows = self.backend.run(
             """
             SELECT CAST(MIN(created_at) AS DATE), CAST(MAX(created_at) AS DATE),
-                   MAX(GREATEST(created_at, COALESCE(last_activity_at, created_at)))
+                   MAX(CASE WHEN last_activity_at > created_at THEN last_activity_at ELSE created_at END)
             FROM contacts
-            """
-        ).fetchone()
-        if row is None or row[0] is None:
+            """,
+            {},
+        )
+        if not rows or rows[0][0] is None:
             raise ValueError("The contacts table is empty.")
-        self.min_date: date = row[0]
-        self.max_date: date = row[1]
-        self.as_of: datetime = row[2]
+        self.min_date: date = _as_date(rows[0][0])
+        self.max_date: date = _as_date(rows[0][1])
+        self.as_of: datetime = rows[0][2]
 
     def _run(self, query: str, params: dict[str, Any]) -> list[dict[str, Any]]:
-        sql = read_sql(QUERY_FILES[query])
-        used = set(_PARAM_RE.findall(sql))
-        missing = used - params.keys()
-        if missing:
-            raise ValueError(f"Missing parameters for {query}: {sorted(missing)}")
-        cursor = self.con.execute(sql, {k: v for k, v in params.items() if k in used})
-        columns = [d[0] for d in cursor.description]
-        return [{c: _jsonable(v) for c, v in zip(columns, row, strict=True)} for row in cursor.fetchall()]
+        columns, rows = self.backend.run(read_sql(QUERY_FILES[query]), params)
+        return [{c: _jsonable(v) for c, v in zip(columns, row, strict=True)} for row in rows]
 
     def _window(self, start_date: str | None, end_date: str | None) -> dict[str, date]:
         start, end_excl = validate_date_range(
@@ -147,9 +110,9 @@ class LeadFunnel:
         return {"start_date": start, "end_date_excl": end_excl}
 
     def dataset_info(self) -> dict[str, Any]:
-        counts = {t: self.con.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0] for t in TABLES}
+        counts = {t: self.backend.run(f"SELECT COUNT(*) FROM {t}", {})[1][0][0] for t in TABLES}
         return {
-            "data_dir": str(self.data_dir),
+            "source": self.backend.description,
             "row_counts": counts,
             "created_date_range": [self.min_date.isoformat(), self.max_date.isoformat()],
             "as_of": self.as_of.isoformat(),

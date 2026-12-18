@@ -47,4 +47,4 @@ LEFT JOIN open_deals AS d
   ON d.primary_contact_id = l.contact_id
 WHERE DATEDIFF('day', l.last_touch_at, $as_of) >= $stale_days
 ORDER BY days_since_last_touch DESC, l.contact_id
-LIMIT $limit;
+OFFSET 0 ROWS FETCH NEXT $limit ROWS ONLY;

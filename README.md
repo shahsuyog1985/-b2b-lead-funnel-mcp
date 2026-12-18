@@ -1,8 +1,17 @@
-# B2B Lead Funnel (AI-powered) Analytics Server
+# B2B Lead Funnel (AI-powered) Analytics Server: HubSpot -> Microsoft Fabric
 
-An **MCP server** that lets AI assistants analyze a HubSpot-style B2B lead funnel through
-**safe, predefined tools**: fixed SQL, typed parameters and input validation. There is no
+An **MCP server** that lets AI assistants analyze a B2B lead funnel through **safe,
+predefined tools**: fixed SQL, typed parameters and input validation. There is no
 free-text SQL tool.
+
+The data flows **HubSpot -> Microsoft Fabric -> MCP**:
+
+1. Synthetic CRM data is seeded into a HubSpot developer test account.
+2. It is pulled back through the CRM API.
+3. It is loaded into a Fabric lakehouse as Delta tables.
+4. The MCP server queries it through the lakehouse's SQL analytics endpoint.
+
+The same SQL also runs on a local DuckDB copy, so the demo works with no accounts at all.
 
 > ### ⚠️ Synthetic data, built with AI assistance
 > - **All data in this repository is synthetic.** It describes a *fictional* packaging
@@ -24,21 +33,47 @@ free-text SQL tool.
 - **Attribution gaps:** 14% of paid/email contacts have no `utm_campaign`. That covers
   $134,900 of paid-search won revenue that can't be credited to a campaign.
 - **Stalled pipeline:** 13 opportunities worth $383,000 have had no activity for 21+ days.
+- **Engineering:** one set of SQL runs on DuckDB and on Fabric's T-SQL endpoint. Parity is
+  proven by tests against SQL Server, which caught a T-SQL integer-average bug.
 
 ## What to review first
 
 1. The narrative: [ANALYSIS.md](ANALYSIS.md)
 2. The numbered SQL: [src/b2b_lead_funnel_mcp/sql/](src/b2b_lead_funnel_mcp/sql/) (00 -> 06)
 3. The MCP tools and their validation: [server.py](src/b2b_lead_funnel_mcp/server.py) and [analytics.py](src/b2b_lead_funnel_mcp/analytics.py)
-4. Moving it to Fabric and Power BI: [docs/fabric-and-power-bi.md](docs/fabric-and-power-bi.md)
+4. The HubSpot -> Fabric pipeline: [docs/hubspot-setup.md](docs/hubspot-setup.md) and [docs/fabric-and-power-bi.md](docs/fabric-and-power-bi.md)
 
 ## How it works
 
 ```
-generate.py ──► data/synthetic/*.csv ──┐
-                                       ├──► DuckDB (in memory) ──► sql/00-06 ──► MCP tools
-hubspot.py (optional) ─► data/hubspot/ ┘      typed tables + contacts_clean view
+                      hubspot_seed.py               hubspot.py (pull)
+generate.py ─► CSVs ─────────────────► HubSpot ─────────────────────► data/hubspot/*.csv
+     │                          (developer test account)                      │
+     │                                                                        ▼
+     │                                               fabric.py ─► OneLake Delta tables
+     │                                                            + contacts_clean view
+     ▼                                                                        │
+DuckDB (in memory) ◄── LEAD_FUNNEL_BACKEND=duckdb    LEAD_FUNNEL_BACKEND=fabric ─► SQL analytics endpoint
+        └──────────────── same sql/00-06 files ─► MCP tools ◄────────────────────────┘
 ```
+
+| Step | Command | Guide |
+| --- | --- | --- |
+| Generate synthetic data | `b2b-lead-funnel-generate` | (data is already committed) |
+| Seed a HubSpot test account | `b2b-lead-funnel-hubspot-seed --portal-id …` | [docs/hubspot-setup.md](docs/hubspot-setup.md) |
+| Pull from HubSpot | `b2b-lead-funnel-hubspot-pull --out data/hubspot` | [docs/hubspot-setup.md](docs/hubspot-setup.md) |
+| Load into Fabric | `b2b-lead-funnel-fabric-load --from data/hubspot …` | [docs/fabric-and-power-bi.md](docs/fabric-and-power-bi.md) |
+| Serve the tools | `LEAD_FUNNEL_BACKEND=fabric b2b-lead-funnel-mcp` | [docs/fabric-and-power-bi.md](docs/fabric-and-power-bi.md) |
+
+> **What has been tested.** Every step is covered by automated tests (92 in total):
+> - **HubSpot.** The seed and pull run against an in-memory fake of the HubSpot API, and
+>   the full round trip reproduces every analysis exactly.
+> - **Fabric.** The Delta tables are written and read back locally.
+> - **Fabric SQL.** Every query runs as T-SQL on SQL Server 2022 with Fabric's collation
+>   and must return identical results to DuckDB.
+>
+> The live HubSpot and Fabric runs haven't happened yet. They need your accounts and
+> your interactive sign-in.
 
 | Table | Rows | HubSpot equivalent |
 | --- | ---: | --- |
@@ -76,7 +111,7 @@ Lifecycle stages: `lead`, `mql`, `sql`, `opportunity`, `won`, `lost`. Stage hist
 Safety design:
 
 - Queries are loaded only from the packaged `sql/` folder, by a fixed name.
-- Values are passed as bound DuckDB parameters, never formatted into the SQL.
+- Values are passed as bound parameters (DuckDB named parameters, or ODBC `?` parameters on Fabric), never formatted into the SQL.
 - Text inputs must match an allow-list.
 - Integers are range-checked, and booleans and strings are rejected.
 - Validation failures go back to the model as a clear `ToolError`.
@@ -91,7 +126,7 @@ python -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\Activate.ps1
 pip install -e ".[dev,charts]"
 
-pytest                               # 50 tests
+pytest                               # 82 tests; 10 more run against SQL Server (see below)
 b2b-lead-funnel-mcp                  # start the MCP server (stdio)
 ```
 
@@ -120,58 +155,57 @@ b2b-lead-funnel-generate --out data/synthetic   # regenerate the synthetic CSVs 
 python scripts/generate_charts.py               # rebuild charts/ from the data
 ```
 
-## Optional: pull from a HubSpot developer test account
+## End-to-end: HubSpot -> Fabric
 
-[`hubspot.py`](src/b2b_lead_funnel_mcp/hubspot.py) pulls the same four objects through the
-CRM v3 API and writes CSVs in the same layout.
-
-1. Create a free HubSpot developer account and a **test account** in it.
-2. Create a private app with read scopes for contacts, companies, deals and owners.
-3. Run:
+You'll need a free HubSpot developer test account and Microsoft Fabric access. Fabric
+requires a work or school Microsoft account. Both guides cover setup step by step:
 
 ```bash
-pip install -e ".[hubspot]"
-export HUBSPOT_ACCESS_TOKEN=...                 # never commit it; see .env.example
-b2b-lead-funnel-hubspot-pull --out data/hubspot # data/hubspot/ is git-ignored
-LEAD_FUNNEL_DATA_DIR=data/hubspot b2b-lead-funnel-mcp
+pip install -e ".[hubspot,fabric]"
+export HUBSPOT_ACCESS_TOKEN=...                                 # test-account token, shell only
+b2b-lead-funnel-hubspot-seed --portal-id <your test portal ID>  # 1. synthetic data -> HubSpot
+b2b-lead-funnel-hubspot-pull --out data/hubspot                 # 2. HubSpot -> CSV (git-ignored)
+b2b-lead-funnel-fabric-load --from data/hubspot \
+    --workspace <workspace> --lakehouse <lakehouse> \
+    --sql-endpoint <id>.datawarehouse.fabric.microsoft.com      # 3. CSV -> OneLake Delta + view
+LEAD_FUNNEL_BACKEND=fabric FABRIC_SQL_ENDPOINT=<id>.datawarehouse.fabric.microsoft.com \
+    FABRIC_LAKEHOUSE=<lakehouse> b2b-lead-funnel-mcp           # 4. MCP tools on Fabric
 ```
 
-Mapping notes: UTMs are parsed from the first page seen URL. HubSpot has no "lost"
-lifecycle stage, so `lost` comes from a closed-lost deal or the `UNQUALIFIED` lead status.
-The mapping and pagination are unit tested against canned API responses. The live API
-call itself was not exercised while building this project.
+Things to know:
 
-## Moving to Microsoft Fabric / Power BI
-
-The SQL sticks to what DuckDB and the Fabric SQL analytics endpoint share: CTEs, joins,
-`CASE`, `COALESCE`, `NULLIF`, `CONCAT`, `ROW_NUMBER()` and `CAST`. Three differences remain,
-and they are documented:
-
-- `$param` -> `@param`
-- `LIMIT n` -> `TOP (n)`
-- `DATEDIFF('minute', …)` -> `DATEDIFF(minute, …)`
-
-A test fails if any other DuckDB-only syntax shows up.
-[docs/fabric-and-power-bi.md](docs/fabric-and-power-bi.md) covers the following:
-
-- Loading the CSVs as lakehouse Delta tables
-- Creating the `contacts_clean` view on the SQL endpoint
-- Pointing the MCP server at Fabric through ODBC
-- A one-page Power BI layout with DAX measures for funnel, channel, speed-to-lead, stalled leads and data quality
+- **HubSpot.** HubSpot computes original source, lifecycle stage dates and first
+  engagement itself, and an API client can't back-date them. The seed therefore stores
+  the synthetic history in a clearly labeled `demo_*` property group, and the pull reads
+  it back. [docs/hubspot-setup.md](docs/hubspot-setup.md) explains this and the safety
+  rails: portal ID confirmation, no double seeding, `--purge`.
+- **Fabric.** Sign-in is interactive: an `az login` session or a browser window. No
+  secrets are stored. Each query gets a fresh Entra ID token.
+- **SQL portability.** The SQL files stick to syntax DuckDB and T-SQL share.
+  [`dialect.py`](src/b2b_lead_funnel_mcp/dialect.py) rewrites only parameter markers,
+  `DATEDIFF` date parts and `CREATE OR ALTER VIEW`.
+- **SQL Server parity tests.** To run them, start a local SQL Server 2022 container and
+  set `LEAD_FUNNEL_TEST_MSSQL`. The instructions are at the top of
+  [`tests/test_tsql_parity.py`](tests/test_tsql_parity.py).
 
 ## Project layout
 
 ```
 src/b2b_lead_funnel_mcp/
   generate.py     synthetic data generator
-  analytics.py    DuckDB loading, validation, query runner
+  analytics.py    input validation and the fixed analyses
+  backends.py     DuckDB (local) and Fabric SQL endpoint (ODBC + Entra ID) backends
+  dialect.py      DuckDB -> T-SQL rewrites (parameters, DATEDIFF, CREATE OR ALTER VIEW)
   server.py       MCP tool definitions
-  hubspot.py      optional HubSpot CRM v3 pull
-  sql/            00_schema.sql ... 06_data_quality.sql
+  hubspot_seed.py seed / purge a HubSpot developer test account
+  hubspot.py      HubSpot CRM v3 pull into CSVs
+  fabric.py       OneLake Delta load + view deployment
+  sql/            00_schema, 00_contacts_clean, 01 ... 06
 data/synthetic/   committed synthetic CSVs
 charts/           figures used in ANALYSIS.md
-docs/             Fabric and Power BI notes
-tests/            unit tests (generator, SQL, portability, tools, HubSpot mapping)
+docs/             HubSpot setup; Fabric setup and Power BI page
+tests/            generator, analyses, SQL portability, SQL Server parity, MCP tools,
+                  HubSpot seed/pull round trip (fake API), Fabric Delta round trip
 ```
 
 ## License

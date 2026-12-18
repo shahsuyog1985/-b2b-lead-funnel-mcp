@@ -32,4 +32,4 @@ LEFT JOIN won_revenue AS w
   ON w.primary_contact_id = c.contact_id
 GROUP BY c.channel, c.lead_source, c.campaign
 ORDER BY leads DESC, c.channel, c.campaign
-LIMIT $limit;
+OFFSET 0 ROWS FETCH NEXT $limit ROWS ONLY;

@@ -52,7 +52,7 @@ def test_dataset_info(funnel: LeadFunnel) -> None:
 
 
 def test_dedup_view_removes_duplicate_emails(funnel: LeadFunnel) -> None:
-    raw, clean, distinct = funnel.con.execute(
+    raw, clean, distinct = funnel.backend.con.execute(
         """
         SELECT (SELECT COUNT(*) FROM contacts),
                (SELECT COUNT(*) FROM contacts_clean),
@@ -64,7 +64,7 @@ def test_dedup_view_removes_duplicate_emails(funnel: LeadFunnel) -> None:
 
 def test_leads_by_source_campaign_totals_match_cohort(funnel: LeadFunnel) -> None:
     rows = funnel.leads_by_source_campaign(limit=500)
-    total = funnel.con.execute("SELECT COUNT(*) FROM contacts_clean").fetchone()[0]
+    total = funnel.backend.con.execute("SELECT COUNT(*) FROM contacts_clean").fetchone()[0]
     assert sum(r["leads"] for r in rows) == total
     assert any(r["campaign"] == "(missing utm)" for r in rows)
 

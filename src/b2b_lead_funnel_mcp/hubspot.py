@@ -8,10 +8,14 @@ Auth: a private app (or service key) access token in ``HUBSPOT_ACCESS_TOKEN`` wi
 ``crm.objects.contacts.read``, ``crm.objects.companies.read``, ``crm.objects.deals.read``
 and ``crm.objects.owners.read`` scopes. Never commit the token or the pulled data.
 
-Mapping notes (HubSpot has no single "lost" lifecycle stage or UTM fields on contacts):
-* UTMs are parsed from the contact's first page seen URL (``hs_analytics_first_url``).
-* ``lost`` = an SQL/opportunity contact whose primary deal is closed lost (dated by the
-  deal close date), or a contact with lead status ``UNQUALIFIED`` (undated).
+Mapping notes:
+* Records created by ``hubspot_seed`` carry ``demo_*`` properties holding the synthetic
+  history (HubSpot computes the native equivalents itself, so they can't be back-dated).
+  When a record has them, they win over the native values.
+* Otherwise native properties are used. HubSpot has no UTM fields on contacts or a "lost"
+  lifecycle stage, so UTMs are parsed from ``hs_analytics_first_url``, and ``lost`` = an
+  SQL/opportunity contact whose primary deal is closed lost (dated by the deal close
+  date), or a contact with lead status ``UNQUALIFIED`` (undated).
 """
 
 from __future__ import annotations
@@ -26,7 +30,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qs, urlparse
 
-from .generate import write_csvs
+from .generate import REPS, write_csvs
 
 API_BASE = "https://api.hubapi.com"
 PAGE_SIZE = 100
@@ -51,6 +55,13 @@ LIFECYCLE_MAP = {
     "marketingqualifiedlead": "mql", "salesqualifiedlead": "sql",
     "opportunity": "opportunity", "customer": "won", "evangelist": "won",
 }
+# Read back the properties hubspot_seed writes (see hubspot_seed.DEMO_PROPERTIES).
+DEMO_CONTACT = ["demo_record_id", "demo_email", "demo_lead_source", "demo_source_detail", "demo_utm_source",
+                "demo_utm_medium", "demo_utm_campaign", "demo_lifecycle_stage", "demo_owner_id",
+                "demo_created_at", "demo_owner_assigned_at", "demo_first_contacted_at", "demo_last_activity_at",
+                *[f"demo_date_entered_{s}" for s in ("lead", "mql", "sql", "opportunity", "won", "lost")]]
+DEMO_COMPANY = ["demo_record_id", "demo_industry", "demo_employee_band", "demo_owner_id", "demo_created_at"]
+DEMO_DEAL = ["demo_record_id", "demo_owner_id", "demo_created_at"]
 EMPLOYEE_BANDS = [(49, "1-49"), (199, "50-199"), (499, "200-499"), (999, "500-999")]
 
 
@@ -104,17 +115,18 @@ def map_owner(owner: dict[str, Any]) -> dict[str, Any]:
 
 def map_company(record: dict[str, Any]) -> dict[str, Any]:
     p = record.get("properties", {})
+    demo = bool(p.get("demo_record_id"))
     return {
         "company_id": hs_int(record.get("id")),
         "name": p.get("name"),
         "domain": p.get("domain"),
-        "industry": p.get("industry"),
-        "employee_band": employee_band(p.get("numberofemployees")),
+        "industry": p.get("demo_industry") if demo else p.get("industry"),
+        "employee_band": p.get("demo_employee_band") if demo else employee_band(p.get("numberofemployees")),
         "annual_revenue": hs_int(p.get("annualrevenue")),
         "city": p.get("city"),
         "state": p.get("state"),
-        "hubspot_owner_id": hs_int(p.get("hubspot_owner_id")),
-        "created_at": hs_timestamp(p.get("createdate")),
+        "hubspot_owner_id": hs_int(p.get("demo_owner_id") if demo else p.get("hubspot_owner_id")),
+        "created_at": hs_timestamp(p.get("demo_created_at") if demo else p.get("createdate")),
     }
 
 
@@ -125,17 +137,18 @@ def _first_association(record: dict[str, Any], kind: str) -> int | None:
 
 def map_deal(record: dict[str, Any]) -> dict[str, Any]:
     p = record.get("properties", {})
+    demo = bool(p.get("demo_record_id"))
     close = hs_timestamp(p.get("closedate"))
     return {
         "deal_id": hs_int(record.get("id")),
         "deal_name": p.get("dealname"),
         "company_id": _first_association(record, "companies"),
         "primary_contact_id": _first_association(record, "contacts"),
-        "hubspot_owner_id": hs_int(p.get("hubspot_owner_id")),
+        "hubspot_owner_id": hs_int(p.get("demo_owner_id") if demo else p.get("hubspot_owner_id")),
         "pipeline": p.get("pipeline"),
         "dealstage": p.get("dealstage"),
         "amount": p.get("amount") or None,
-        "created_at": hs_timestamp(p.get("createdate")),
+        "created_at": hs_timestamp(p.get("demo_created_at") if demo else p.get("createdate")),
         "close_date": close[:10] if close else None,
         "closed_lost_reason": p.get("closed_lost_reason") or None,
     }
@@ -145,6 +158,8 @@ def map_contact(record: dict[str, Any], lost_on: dict[int, str | None] | None = 
     """Map a HubSpot contact. ``lost_on`` maps contact id -> close date of a closed-lost deal."""
     p = record.get("properties", {})
     contact_id = hs_int(record.get("id"))
+    if p.get("demo_record_id"):
+        return _map_demo_contact(contact_id, p)
     stage = LIFECYCLE_MAP.get((p.get("lifecyclestage") or "").lower(), "lead")
     date_lost = None
     lost_on = lost_on or {}
@@ -183,7 +198,45 @@ def map_contact(record: dict[str, Any], lost_on: dict[int, str | None] | None = 
     }
 
 
+def _map_demo_contact(contact_id: int | None, p: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "contact_id": contact_id,
+        "first_name": p.get("firstname"),
+        "last_name": p.get("lastname"),
+        "email": p.get("demo_email") or p.get("email"),
+        "job_title": p.get("jobtitle"),
+        "company_id": hs_int(p.get("associatedcompanyid")),
+        "lead_source": p.get("demo_lead_source"),
+        "source_detail": p.get("demo_source_detail"),
+        "utm_source": p.get("demo_utm_source"),
+        "utm_medium": p.get("demo_utm_medium"),
+        "utm_campaign": p.get("demo_utm_campaign"),
+        "lifecycle_stage": p.get("demo_lifecycle_stage"),
+        "hubspot_owner_id": hs_int(p.get("demo_owner_id")),
+        "created_at": hs_timestamp(p.get("demo_created_at")),
+        "owner_assigned_at": hs_timestamp(p.get("demo_owner_assigned_at")),
+        "first_contacted_at": hs_timestamp(p.get("demo_first_contacted_at")),
+        "last_activity_at": hs_timestamp(p.get("demo_last_activity_at")),
+        **{f"date_entered_{s}": hs_timestamp(p.get(f"demo_date_entered_{s}"))
+           for s in ("lead", "mql", "sql", "opportunity", "won", "lost")},
+    }
+
+
+def synthetic_owners() -> list[dict[str, Any]]:
+    """The fictional reps referenced by demo_owner_id (HubSpot owners must be real users)."""
+    return [{"owner_id": r.owner_id, "first_name": r.first_name, "last_name": r.last_name,
+             "email": f"{r.first_name.lower()}.{r.last_name.lower()}@distributor.example", "team": r.team}
+            for r in REPS]
+
+
 # ---------- API access ----------
+
+class HubSpotError(RuntimeError):
+    def __init__(self, status: int, message: str) -> None:
+        super().__init__(f"HubSpot API error {status}: {message}")
+        self.status = status
+        self.message = message
+
 
 class HubSpotClient:
     def __init__(self, token: str) -> None:
@@ -192,15 +245,27 @@ class HubSpotClient:
         self.session = requests.Session()
         self.session.headers.update({"Authorization": f"Bearer {token}"})
 
-    def _get(self, path: str, params: dict[str, Any]) -> dict[str, Any]:
+    def _request(self, method: str, path: str, params: dict[str, Any] | None = None,
+                 json: dict[str, Any] | None = None) -> dict[str, Any]:
         for attempt in range(MAX_RETRIES):
-            response = self.session.get(f"{API_BASE}{path}", params=params, timeout=30)
-            if response.status_code == 429:  # rate limited: back off and retry
+            response = self.session.request(method, f"{API_BASE}{path}", params=params, json=json, timeout=60)
+            if response.status_code == 429 or response.status_code >= 500:  # back off and retry
                 time.sleep(float(response.headers.get("Retry-After", 2 ** attempt)))
                 continue
-            response.raise_for_status()
-            return response.json()
-        raise RuntimeError(f"HubSpot kept rate limiting {path}; try again later.")
+            if response.status_code >= 400:
+                try:
+                    message = response.json().get("message", response.text)
+                except ValueError:
+                    message = response.text
+                raise HubSpotError(response.status_code, message)
+            return response.json() if response.content else {}
+        raise HubSpotError(429, f"HubSpot kept rate limiting {path}; try again later.")
+
+    def _get(self, path: str, params: dict[str, Any]) -> dict[str, Any]:
+        return self._request("GET", path, params=params)
+
+    def post(self, path: str, body: dict[str, Any]) -> dict[str, Any]:
+        return self._request("POST", path, json=body)
 
     def paginate(self, path: str, params: dict[str, Any]) -> Iterator[dict[str, Any]]:
         params = {**params, "limit": PAGE_SIZE}
@@ -221,11 +286,15 @@ class HubSpotClient:
 
 def pull(client: HubSpotClient) -> dict[str, list[dict[str, Any]]]:
     owners = [map_owner(o) for o in client.paginate("/crm/v3/owners", {})]
-    companies = [map_company(c) for c in client.objects("companies", COMPANY_PROPERTIES)]
-    deals = [map_deal(d) for d in client.objects("deals", DEAL_PROPERTIES, ["contacts", "companies"])]
+    companies = [map_company(c) for c in client.objects("companies", COMPANY_PROPERTIES + DEMO_COMPANY)]
+    deals = [map_deal(d) for d in client.objects("deals", DEAL_PROPERTIES + DEMO_DEAL, ["contacts", "companies"])]
     lost_on = {d["primary_contact_id"]: d["close_date"] for d in deals
                if d["dealstage"] == "closedlost" and d["primary_contact_id"]}
-    contacts = [map_contact(c, lost_on) for c in client.objects("contacts", CONTACT_PROPERTIES)]
+    raw_contacts = client.objects("contacts", CONTACT_PROPERTIES + DEMO_CONTACT)
+    contacts = [map_contact(c, lost_on) for c in raw_contacts]
+    if any(c.get("properties", {}).get("demo_owner_id") for c in raw_contacts):
+        real_ids = {o["owner_id"] for o in owners}
+        owners += [o for o in synthetic_owners() if o["owner_id"] not in real_ids]
     return {"owners": owners, "companies": companies, "contacts": contacts, "deals": deals}
 
 

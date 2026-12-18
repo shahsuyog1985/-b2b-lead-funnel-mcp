@@ -36,9 +36,10 @@ def _validated(call: Callable[[], T]) -> T:
 
 @mcp.tool()
 def dataset_info() -> dict[str, Any]:
-    """Describe the loaded CRM extract: row counts, valid date range, as-of time and allowed filter values.
+    """Describe the data source (local DuckDB or Fabric), row counts, valid date range, as-of time and allowed values.
 
-    The default data is synthetic (generated for a fictional packaging distributor).
+    The data is synthetic (generated for a fictional packaging distributor), even when it was
+    round-tripped through a HubSpot test account and loaded into Fabric.
     """
     return _validated(lambda: funnel().dataset_info())
 
