@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+.env
+*.duckdb
+*.duckdb.wal
+# Real CRM pulls stay local: only the synthetic data is committed.
+data/hubspot/

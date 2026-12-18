@@ -1,0 +1,401 @@
+company_id,name,domain,industry,employee_band,annual_revenue,city,state,hubspot_owner_id,created_at
+5001,Prairie Bakery Inc,prairiebakery.example,Food & Beverage,200-499,39210000,Dallas,TX,,2025-08-20 14:57:34
+5002,Blue Ridge Outfitters Inc,blueridgeoutfitters.example,E-commerce Retail,1-49,4220000,Dallas,TX,,2025-11-05 13:45:41
+5003,Highland Outfitters LLC,highlandoutfitters.example,E-commerce Retail,50-199,26210000,Dallas,TX,,2023-10-17 16:44:27
+5004,Maple Supply LLC,maplesupply.example,Industrial,1-49,2450000,Kansas City,MO,,2024-11-08 07:54:22
+5005,Keystone Supply Inc,keystonesupply.example,Industrial,200-499,94230000,Charlotte,NC,,2024-11-10 07:18:53
+5006,Prairie Fulfillment LLC,prairiefulfillment.example,3PL & Fulfillment,200-499,45040000,Columbus,OH,,2025-02-09 22:54:14
+5007,Willow Bakery,willowbakery.example,Food & Beverage,1-49,3610000,Nashville,TN,,2024-11-18 10:42:17
+5008,Highland Coffee Roasters LLC,highlandcoffeeroasters.example,Food & Beverage,50-199,18150000,Dallas,TX,,2025-03-01 22:40:44
+5009,Westfield Labs Co,westfieldlabs.example,Pharmaceutical,200-499,45120000,Portland,OR,,2025-10-31 16:25:17
+5010,Blue Ridge Pharma Co,blueridgepharma.example,Pharmaceutical,1-49,5890000,Charlotte,NC,,2024-02-13 11:16:08
+5011,Ironwood Supply,ironwoodsupply.example,Industrial,500-999,133430000,Denver,CO,107,2024-06-29 12:48:03
+5012,Redline Cosmetics,redlinecosmetics.example,Health & Beauty,50-199,20800000,Denver,CO,,2024-08-10 12:35:55
+5013,Summit Bakery Co,summitbakery.example,Food & Beverage,200-499,49370000,Atlanta,GA,,2025-06-24 11:46:56
+5014,Juniper Supply LLC,junipersupply.example,Industrial,50-199,21380000,Chicago,IL,,2023-07-25 14:38:12
+5015,Redline Fulfillment LLC,redlinefulfillment.example,3PL & Fulfillment,50-199,19500000,Portland,OR,,2025-12-02 13:31:01
+5016,Cedar Fulfillment Co,cedarfulfillment.example,3PL & Fulfillment,1-49,4500000,Dallas,TX,,2025-09-13 07:31:52
+5017,Blue Ridge Naturals LLC,blueridgenaturals.example,Health & Beauty,200-499,40900000,Milwaukee,WI,,2024-06-10 17:27:13
+5018,Coastal Pharma Co,coastalpharma.example,Pharmaceutical,50-199,16390000,Nashville,TN,,2024-06-21 11:15:14
+5019,Blue Ridge Logistics Inc,blueridgelogistics.example,3PL & Fulfillment,50-199,13360000,Dallas,TX,,2025-09-21 15:03:14
+5020,Blue Ridge Brewing Co,blueridgebrewing.example,Food & Beverage,1-49,4940000,Dallas,TX,,2025-04-27 13:46:59
+5021,Aspen Home LLC,aspenhome.example,E-commerce Retail,200-499,42570000,Portland,OR,,2025-08-25 14:22:27
+5022,Copper Pet Co Inc,copperpetco.example,E-commerce Retail,200-499,36500000,Louisville,KY,,2024-10-16 15:51:55
+5023,Cedar Labs LLC,cedarlabs.example,Pharmaceutical,1-49,3860000,Phoenix,AZ,,2025-02-20 11:55:59
+5024,Blue Ridge Pet Co Inc,blueridgepetco.example,E-commerce Retail,1-49,5680000,Louisville,KY,,2025-08-29 19:54:15
+5025,Pioneer Outfitters,pioneeroutfitters.example,E-commerce Retail,50-199,26870000,Sacramento,CA,,2025-06-17 10:24:16
+5026,Coastal Pet Co Co,coastalpetco.example,E-commerce Retail,50-199,28710000,Milwaukee,WI,,2024-05-12 14:31:09
+5027,Lakeshore Manufacturing LLC,lakeshoremanufacturing.example,Industrial,1000+,657850000,Indianapolis,IN,108,2025-10-05 06:30:32
+5028,Coastal Cosmetics Inc,coastalcosmetics.example,Health & Beauty,1000+,422640000,Columbus,OH,107,2024-01-11 17:25:07
+5029,Aspen Labs Inc,aspenlabs.example,Pharmaceutical,50-199,20560000,Denver,CO,,2024-06-15 10:16:13
+5030,Bayview Logistics LLC,bayviewlogistics.example,3PL & Fulfillment,1-49,4840000,Chicago,IL,,2024-08-21 10:48:59
+5031,Blue Ridge Foods,blueridgefoods.example,Food & Beverage,50-199,10980000,Charlotte,NC,,2024-05-31 09:16:08
+5032,Coastal Fulfillment Inc,coastalfulfillment.example,3PL & Fulfillment,500-999,121230000,Atlanta,GA,108,2024-03-16 22:51:41
+5033,Oakmont Foods Co,oakmontfoods.example,Food & Beverage,500-999,263870000,Chicago,IL,108,2025-08-06 18:47:35
+5034,Redline Supply Co,redlinesupply.example,Industrial,50-199,13030000,Minneapolis,MN,,2024-02-22 17:32:31
+5035,Silverleaf Brewing Inc,silverleafbrewing.example,Food & Beverage,50-199,9870000,Sacramento,CA,,2024-12-26 15:40:16
+5036,Pioneer Pet Co,pioneerpetco.example,E-commerce Retail,50-199,27710000,Chicago,IL,,2023-12-26 18:34:02
+5037,Stonebridge Fulfillment LLC,stonebridgefulfillment.example,3PL & Fulfillment,50-199,16220000,Columbus,OH,,2023-09-09 21:02:57
+5038,Northgate Pharma LLC,northgatepharma.example,Pharmaceutical,200-499,66950000,Atlanta,GA,,2024-10-12 21:47:09
+5039,Coastal Labs LLC,coastallabs.example,Pharmaceutical,1000+,881730000,Portland,OR,107,2025-06-02 15:21:50
+5040,Coastal Outfitters LLC,coastaloutfitters.example,E-commerce Retail,1-49,2480000,Portland,OR,,2025-10-24 17:14:12
+5041,Stonebridge Pet Co Co,stonebridgepetco.example,E-commerce Retail,50-199,13510000,Portland,OR,,2025-11-08 14:25:21
+5042,Silverleaf Coffee Roasters Co,silverleafcoffeeroasters.example,Food & Beverage,50-199,22450000,Charlotte,NC,,2023-07-23 13:01:07
+5043,Aspen Supply LLC,aspensupply.example,Industrial,50-199,9760000,Louisville,KY,,2024-04-01 11:46:50
+5044,Maple Outfitters Inc,mapleoutfitters.example,E-commerce Retail,50-199,14040000,Indianapolis,IN,,2023-12-08 11:33:59
+5045,Foxglove Pharma Co,foxglovepharma.example,Pharmaceutical,50-199,27230000,Milwaukee,WI,,2024-03-04 10:54:07
+5046,Juniper Manufacturing Co,junipermanufacturing.example,Industrial,200-499,76020000,Atlanta,GA,,2024-05-14 08:26:42
+5047,Riverbend Cosmetics Co,riverbendcosmetics.example,Health & Beauty,50-199,15020000,Sacramento,CA,,2025-05-01 11:37:38
+5048,Prairie Logistics,prairielogistics.example,3PL & Fulfillment,50-199,19120000,Nashville,TN,,2023-09-12 18:50:47
+5049,Pioneer Coffee Roasters Co,pioneercoffeeroasters.example,Food & Beverage,50-199,15640000,Nashville,TN,,2023-08-17 20:15:43
+5050,Granite Labs LLC,granitelabs.example,Pharmaceutical,1-49,6330000,Columbus,OH,,2024-03-17 17:04:29
+5051,Copper Pharma,copperpharma.example,Pharmaceutical,50-199,21990000,Dallas,TX,,2025-11-27 18:55:49
+5052,Aspen Bakery,aspenbakery.example,Food & Beverage,1-49,5060000,Portland,OR,,2024-08-14 06:15:58
+5053,Evergreen Naturals,evergreennaturals.example,Health & Beauty,200-499,69300000,Louisville,KY,,2023-10-21 18:39:52
+5054,Juniper Outfitters,juniperoutfitters.example,E-commerce Retail,500-999,183990000,Kansas City,MO,108,2023-10-25 09:40:17
+5055,Clearwater Home LLC,clearwaterhome.example,E-commerce Retail,1-49,3260000,Columbus,OH,,2025-02-27 10:57:34
+5056,Redline Labs,redlinelabs.example,Pharmaceutical,200-499,34240000,Minneapolis,MN,,2024-10-11 10:29:26
+5057,Harbor Pharma,harborpharma.example,Pharmaceutical,50-199,27730000,Kansas City,MO,,2025-11-12 17:48:36
+5058,Riverbend Home Inc,riverbendhome.example,E-commerce Retail,500-999,167220000,Atlanta,GA,108,2024-05-30 15:34:51
+5059,Keystone Labs,keystonelabs.example,Pharmaceutical,1-49,2130000,Denver,CO,,2024-12-23 14:51:25
+5060,Juniper Cosmetics,junipercosmetics.example,Health & Beauty,500-999,195760000,Louisville,KY,108,2024-04-05 13:01:05
+5061,Prairie Outfitters LLC,prairieoutfitters.example,E-commerce Retail,500-999,141510000,Chicago,IL,108,2025-04-30 11:21:48
+5062,Aspen Goods Co,aspengoods.example,E-commerce Retail,200-499,46650000,Sacramento,CA,,2025-09-10 12:47:34
+5063,Harbor Fulfillment LLC,harborfulfillment.example,3PL & Fulfillment,200-499,73020000,Portland,OR,,2023-10-22 04:15:12
+5064,Stonebridge Foods LLC,stonebridgefoods.example,Food & Beverage,1-49,2500000,Phoenix,AZ,,2025-04-23 11:16:49
+5065,Northgate Cosmetics Inc,northgatecosmetics.example,Health & Beauty,200-499,50530000,Chicago,IL,,2024-04-19 03:19:36
+5066,Bayview Goods,bayviewgoods.example,E-commerce Retail,500-999,207240000,Dallas,TX,107,2025-08-20 14:19:54
+5067,Bayview Bakery Inc,bayviewbakery.example,Food & Beverage,50-199,16340000,Denver,CO,,2024-07-02 14:00:54
+5068,Copper Home Inc,copperhome.example,E-commerce Retail,50-199,26650000,Atlanta,GA,,2024-08-19 15:27:11
+5069,Keystone Home,keystonehome.example,E-commerce Retail,50-199,14310000,Minneapolis,MN,,2025-03-26 16:05:17
+5070,Aspen Pet Co LLC,aspenpetco.example,E-commerce Retail,200-499,74100000,Indianapolis,IN,,2024-12-23 04:54:20
+5071,Pioneer Home LLC,pioneerhome.example,E-commerce Retail,50-199,14540000,Dallas,TX,,2024-04-01 15:17:35
+5072,Summit Pharma Inc,summitpharma.example,Pharmaceutical,1-49,4440000,Denver,CO,,2025-03-31 14:41:45
+5073,Brightwater Pet Co Inc,brightwaterpetco.example,E-commerce Retail,1-49,5040000,Dallas,TX,,2025-01-23 14:23:30
+5074,Westfield Fulfillment,westfieldfulfillment.example,3PL & Fulfillment,1000+,532190000,Charlotte,NC,108,2025-02-28 10:14:07
+5075,Juniper Pharma Co,juniperpharma.example,Pharmaceutical,1-49,5350000,Charlotte,NC,,2025-05-27 08:47:30
+5076,Silverleaf Manufacturing Inc,silverleafmanufacturing.example,Industrial,200-499,53820000,Atlanta,GA,,2025-01-27 02:34:08
+5077,Harbor Manufacturing LLC,harbormanufacturing.example,Industrial,50-199,11030000,Kansas City,MO,,2025-11-20 13:30:30
+5078,Evergreen Logistics LLC,evergreenlogistics.example,3PL & Fulfillment,1000+,868740000,Dallas,TX,107,2023-08-14 06:31:04
+5079,Sunrise Brewing LLC,sunrisebrewing.example,Food & Beverage,1-49,3340000,Charlotte,NC,,2025-03-23 07:48:26
+5080,Clearwater Goods,clearwatergoods.example,E-commerce Retail,500-999,206530000,Atlanta,GA,108,2025-01-24 13:03:39
+5081,Juniper Bakery LLC,juniperbakery.example,Food & Beverage,50-199,10610000,Dallas,TX,,2025-04-01 08:04:10
+5082,Summit Outfitters,summitoutfitters.example,E-commerce Retail,200-499,32150000,Phoenix,AZ,,2025-02-10 15:44:55
+5083,Evergreen Coffee Roasters LLC,evergreencoffeeroasters.example,Food & Beverage,500-999,213760000,Portland,OR,107,2024-09-23 07:14:41
+5084,Stonebridge Naturals Inc,stonebridgenaturals.example,Health & Beauty,1-49,4620000,Portland,OR,,2023-08-11 13:18:28
+5085,Cedar Pet Co Co,cedarpetco.example,E-commerce Retail,200-499,63030000,Milwaukee,WI,,2024-07-15 11:38:02
+5086,Aspen Outfitters Co,aspenoutfitters.example,E-commerce Retail,50-199,13530000,Columbus,OH,,2024-01-12 16:36:37
+5087,Summit Supply Inc,summitsupply.example,Industrial,200-499,64250000,Chicago,IL,,2024-09-06 18:11:37
+5088,Blue Ridge Home Co,blueridgehome.example,E-commerce Retail,50-199,11070000,Atlanta,GA,,2025-06-21 10:44:31
+5089,Granite Goods Inc,granitegoods.example,E-commerce Retail,50-199,15400000,Atlanta,GA,,2023-10-03 11:32:52
+5090,Summit Pet Co,summitpetco.example,E-commerce Retail,1-49,4740000,Charlotte,NC,,2024-07-10 14:48:03
+5091,Lakeshore Supply LLC,lakeshoresupply.example,Industrial,500-999,228250000,Phoenix,AZ,107,2025-11-03 21:38:51
+5092,Ironwood Cosmetics Co,ironwoodcosmetics.example,Health & Beauty,50-199,10850000,Charlotte,NC,,2023-07-25 18:29:07
+5093,Prairie Naturals,prairienaturals.example,Health & Beauty,500-999,229670000,Dallas,TX,108,2023-08-01 12:30:15
+5094,Riverbend Pharma LLC,riverbendpharma.example,Pharmaceutical,500-999,246420000,Dallas,TX,108,2024-12-19 19:32:17
+5095,Granite Manufacturing,granitemanufacturing.example,Industrial,500-999,185900000,Phoenix,AZ,108,2024-05-16 15:24:29
+5096,Coastal Logistics LLC,coastallogistics.example,3PL & Fulfillment,1000+,552760000,Dallas,TX,108,2025-10-19 10:30:45
+5097,Coastal Goods,coastalgoods.example,E-commerce Retail,1000+,730330000,Portland,OR,107,2024-07-13 20:08:32
+5098,Sunrise Logistics Inc,sunriselogistics.example,3PL & Fulfillment,500-999,194140000,Phoenix,AZ,108,2025-11-17 15:26:55
+5099,Foxglove Supply Co,foxglovesupply.example,Industrial,50-199,10590000,Denver,CO,,2024-12-31 17:54:34
+5100,Riverbend Logistics,riverbendlogistics.example,3PL & Fulfillment,500-999,103550000,Columbus,OH,108,2025-04-14 15:27:06
+5101,Clearwater Bakery,clearwaterbakery.example,Food & Beverage,1-49,2130000,Atlanta,GA,,2025-01-04 16:18:22
+5102,Northgate Outfitters LLC,northgateoutfitters.example,E-commerce Retail,1-49,5000000,Denver,CO,,2025-06-01 08:05:39
+5103,Willow Goods LLC,willowgoods.example,E-commerce Retail,50-199,13600000,Indianapolis,IN,,2024-02-18 09:16:42
+5104,Aspen Manufacturing LLC,aspenmanufacturing.example,Industrial,1-49,6350000,Milwaukee,WI,,2025-01-30 14:27:44
+5105,Silverleaf Pet Co Co,silverleafpetco.example,E-commerce Retail,1-49,4130000,Denver,CO,,2025-04-04 10:22:36
+5106,Summit Goods Co,summitgoods.example,E-commerce Retail,1-49,5420000,Sacramento,CA,,2025-10-13 18:47:31
+5107,Stonebridge Manufacturing LLC,stonebridgemanufacturing.example,Industrial,50-199,21610000,Atlanta,GA,,2024-03-07 09:48:46
+5108,Clearwater Naturals Inc,clearwaternaturals.example,Health & Beauty,500-999,151170000,Nashville,TN,108,2025-10-29 13:46:08
+5109,Blue Ridge Manufacturing Co,blueridgemanufacturing.example,Industrial,200-499,38720000,Chicago,IL,,2024-05-29 17:23:33
+5110,Oakmont Supply LLC,oakmontsupply.example,Industrial,1-49,4120000,Sacramento,CA,,2023-08-30 09:55:21
+5111,Foxglove Bakery,foxglovebakery.example,Food & Beverage,1000+,937890000,Chicago,IL,108,2023-07-20 16:23:05
+5112,Foxglove Goods Inc,foxglovegoods.example,E-commerce Retail,1-49,3620000,Chicago,IL,,2023-10-28 14:37:24
+5113,Brightwater Foods Co,brightwaterfoods.example,Food & Beverage,500-999,102520000,Dallas,TX,108,2023-12-16 10:26:07
+5114,Redline Brewing Inc,redlinebrewing.example,Food & Beverage,50-199,10920000,Phoenix,AZ,,2024-05-31 08:29:23
+5115,Bayview Outfitters LLC,bayviewoutfitters.example,E-commerce Retail,500-999,255070000,Nashville,TN,108,2025-02-19 04:23:13
+5116,Evergreen Pet Co LLC,evergreenpetco.example,E-commerce Retail,500-999,225760000,Chicago,IL,108,2025-10-01 11:12:07
+5117,Willow Pet Co Inc,willowpetco.example,E-commerce Retail,200-499,69410000,Nashville,TN,,2025-11-11 06:21:15
+5118,Redline Pharma Inc,redlinepharma.example,Pharmaceutical,200-499,68700000,Charlotte,NC,,2023-08-23 17:21:49
+5119,Redline Foods Co,redlinefoods.example,Food & Beverage,500-999,115740000,Chicago,IL,108,2023-09-07 08:42:55
+5120,Summit Naturals Inc,summitnaturals.example,Health & Beauty,50-199,20660000,Portland,OR,,2025-11-16 08:03:08
+5121,Oakmont Bakery Inc,oakmontbakery.example,Food & Beverage,50-199,19160000,Portland,OR,,2025-08-13 11:14:39
+5122,Evergreen Foods Inc,evergreenfoods.example,Food & Beverage,1000+,581340000,Sacramento,CA,107,2024-07-18 15:28:04
+5123,Aspen Coffee Roasters Co,aspencoffeeroasters.example,Food & Beverage,50-199,14450000,Columbus,OH,,2024-02-23 13:45:20
+5124,Riverbend Manufacturing,riverbendmanufacturing.example,Industrial,50-199,24700000,Denver,CO,,2025-08-07 17:41:56
+5125,Clearwater Pharma,clearwaterpharma.example,Pharmaceutical,50-199,15710000,Dallas,TX,,2024-08-25 11:46:06
+5126,Northgate Naturals,northgatenaturals.example,Health & Beauty,1-49,2410000,Sacramento,CA,,2025-08-26 15:23:51
+5127,Copper Fulfillment,copperfulfillment.example,3PL & Fulfillment,500-999,281740000,Minneapolis,MN,108,2024-12-07 07:32:13
+5128,Redline Home LLC,redlinehome.example,E-commerce Retail,200-499,66710000,Atlanta,GA,,2025-08-07 15:36:14
+5129,Foxglove Outfitters Inc,foxgloveoutfitters.example,E-commerce Retail,50-199,22730000,Nashville,TN,,2025-11-03 08:44:48
+5130,Granite Logistics Co,granitelogistics.example,3PL & Fulfillment,1-49,4490000,Sacramento,CA,,2024-10-18 06:47:40
+5131,Summit Coffee Roasters LLC,summitcoffeeroasters.example,Food & Beverage,50-199,12120000,Phoenix,AZ,,2025-01-17 15:49:36
+5132,Keystone Coffee Roasters Inc,keystonecoffeeroasters.example,Food & Beverage,1-49,2220000,Kansas City,MO,,2025-09-10 09:42:27
+5133,Copper Supply LLC,coppersupply.example,Industrial,200-499,58370000,Chicago,IL,,2025-02-15 14:37:31
+5134,Oakmont Manufacturing Inc,oakmontmanufacturing.example,Industrial,1-49,2240000,Louisville,KY,,2025-05-07 10:13:49
+5135,Cedar Foods,cedarfoods.example,Food & Beverage,200-499,55090000,Chicago,IL,,2023-12-13 09:35:53
+5136,Bayview Fulfillment Inc,bayviewfulfillment.example,3PL & Fulfillment,50-199,17640000,Kansas City,MO,,2024-08-19 19:55:20
+5137,Sunrise Outfitters,sunriseoutfitters.example,E-commerce Retail,200-499,37600000,Denver,CO,,2025-11-11 20:10:51
+5138,Keystone Pet Co Co,keystonepetco.example,E-commerce Retail,1-49,3070000,Sacramento,CA,,2024-04-08 11:05:25
+5139,Willow Manufacturing Co,willowmanufacturing.example,Industrial,1-49,2340000,Portland,OR,,2024-02-23 07:32:12
+5140,Aspen Fulfillment Co,aspenfulfillment.example,3PL & Fulfillment,200-499,83790000,Sacramento,CA,,2025-04-05 07:16:12
+5141,Pioneer Naturals Inc,pioneernaturals.example,Health & Beauty,1-49,4170000,Kansas City,MO,,2023-10-22 13:37:28
+5142,Willow Logistics LLC,willowlogistics.example,3PL & Fulfillment,50-199,21500000,Phoenix,AZ,,2023-09-09 09:03:22
+5143,Oakmont Coffee Roasters Co,oakmontcoffeeroasters.example,Food & Beverage,50-199,16300000,Columbus,OH,,2025-02-12 07:55:54
+5144,Blue Ridge Goods,blueridgegoods.example,E-commerce Retail,50-199,23630000,Milwaukee,WI,,2025-10-21 11:51:36
+5145,Prairie Pharma Co,prairiepharma.example,Pharmaceutical,50-199,27960000,Charlotte,NC,,2024-08-28 07:57:53
+5146,Maple Coffee Roasters LLC,maplecoffeeroasters.example,Food & Beverage,1-49,6360000,Minneapolis,MN,,2024-06-14 12:10:23
+5147,Northgate Manufacturing,northgatemanufacturing.example,Industrial,50-199,20840000,Atlanta,GA,,2023-09-16 14:21:04
+5148,Maple Bakery,maplebakery.example,Food & Beverage,1-49,4890000,Minneapolis,MN,,2024-03-25 17:21:05
+5149,Sunrise Naturals Co,sunrisenaturals.example,Health & Beauty,50-199,22110000,Nashville,TN,,2025-07-23 13:05:19
+5150,Westfield Goods Co,westfieldgoods.example,E-commerce Retail,200-499,84710000,Nashville,TN,,2023-11-07 23:58:33
+5151,Oakmont Fulfillment Inc,oakmontfulfillment.example,3PL & Fulfillment,50-199,13240000,Chicago,IL,,2023-10-10 12:14:08
+5152,Redline Coffee Roasters Co,redlinecoffeeroasters.example,Food & Beverage,200-499,80880000,Chicago,IL,,2023-07-31 15:33:02
+5153,Aspen Naturals,aspennaturals.example,Health & Beauty,1-49,5050000,Chicago,IL,,2024-03-03 16:10:46
+5154,Evergreen Brewing,evergreenbrewing.example,Food & Beverage,50-199,28200000,Minneapolis,MN,,2024-03-17 09:47:50
+5155,Evergreen Labs LLC,evergreenlabs.example,Pharmaceutical,50-199,18290000,Portland,OR,,2023-07-31 08:43:36
+5156,Clearwater Manufacturing,clearwatermanufacturing.example,Industrial,50-199,12210000,Denver,CO,,2025-05-12 16:08:55
+5157,Prairie Home Co,prairiehome.example,E-commerce Retail,50-199,25750000,Chicago,IL,,2025-07-28 09:48:10
+5158,Stonebridge Outfitters Inc,stonebridgeoutfitters.example,E-commerce Retail,500-999,179320000,Dallas,TX,108,2025-11-05 11:25:32
+5159,Northgate Labs,northgatelabs.example,Pharmaceutical,1000+,318600000,Atlanta,GA,107,2023-07-27 15:21:50
+5160,Redline Naturals Inc,redlinenaturals.example,Health & Beauty,1-49,5060000,Sacramento,CA,,2025-07-13 15:30:28
+5161,Keystone Foods Inc,keystonefoods.example,Food & Beverage,1-49,2660000,Dallas,TX,,2023-11-19 13:27:07
+5162,Ironwood Manufacturing Inc,ironwoodmanufacturing.example,Industrial,1-49,5490000,Denver,CO,,2024-08-21 06:53:57
+5163,Prairie Labs LLC,prairielabs.example,Pharmaceutical,1-49,3550000,Columbus,OH,,2024-04-27 11:42:42
+5164,Blue Ridge Fulfillment Inc,blueridgefulfillment.example,3PL & Fulfillment,1000+,819030000,Charlotte,NC,107,2024-10-29 17:02:40
+5165,Riverbend Fulfillment Co,riverbendfulfillment.example,3PL & Fulfillment,200-499,34460000,Atlanta,GA,,2025-03-31 15:40:06
+5166,Clearwater Logistics LLC,clearwaterlogistics.example,3PL & Fulfillment,1-49,5580000,Charlotte,NC,,2025-06-06 16:43:29
+5167,Highland Home LLC,highlandhome.example,E-commerce Retail,200-499,81230000,Columbus,OH,,2024-08-21 05:12:02
+5168,Aspen Brewing Co,aspenbrewing.example,Food & Beverage,500-999,285850000,Charlotte,NC,108,2025-03-18 05:41:12
+5169,Granite Fulfillment Inc,granitefulfillment.example,3PL & Fulfillment,500-999,114650000,Atlanta,GA,108,2024-09-11 18:47:28
+5170,Maple Cosmetics,maplecosmetics.example,Health & Beauty,200-499,82620000,Atlanta,GA,,2025-03-04 16:46:27
+5171,Keystone Cosmetics Co,keystonecosmetics.example,Health & Beauty,50-199,22090000,Columbus,OH,,2025-01-23 11:45:27
+5172,Northgate Pet Co Inc,northgatepetco.example,E-commerce Retail,200-499,70580000,Pittsburgh,PA,,2024-09-13 09:50:03
+5173,Harbor Naturals Inc,harbornaturals.example,Health & Beauty,1-49,3590000,Nashville,TN,,2024-05-01 04:09:43
+5174,Evergreen Fulfillment Co,evergreenfulfillment.example,3PL & Fulfillment,50-199,11730000,Columbus,OH,,2024-11-22 11:41:17
+5175,Ironwood Bakery Inc,ironwoodbakery.example,Food & Beverage,200-499,55540000,Charlotte,NC,,2024-05-06 07:49:16
+5176,Highland Pet Co LLC,highlandpetco.example,E-commerce Retail,1000+,904880000,Dallas,TX,108,2025-05-12 07:54:04
+5177,Evergreen Cosmetics,evergreencosmetics.example,Health & Beauty,1000+,938590000,Portland,OR,108,2024-01-19 10:04:35
+5178,Westfield Manufacturing Co,westfieldmanufacturing.example,Industrial,500-999,273610000,Minneapolis,MN,107,2023-09-12 10:14:07
+5179,Lakeshore Naturals LLC,lakeshorenaturals.example,Health & Beauty,200-499,66570000,Columbus,OH,,2024-11-20 12:35:08
+5180,Oakmont Outfitters,oakmontoutfitters.example,E-commerce Retail,200-499,94180000,Columbus,OH,,2024-02-14 07:29:43
+5181,Copper Brewing Inc,copperbrewing.example,Food & Beverage,50-199,12210000,Atlanta,GA,,2023-12-07 09:33:57
+5182,Granite Coffee Roasters Co,granitecoffeeroasters.example,Food & Beverage,1-49,3210000,Milwaukee,WI,,2024-03-02 10:34:05
+5183,Oakmont Cosmetics LLC,oakmontcosmetics.example,Health & Beauty,1-49,5970000,Nashville,TN,,2024-12-22 17:36:02
+5184,Prairie Supply LLC,prairiesupply.example,Industrial,200-499,72170000,Denver,CO,,2024-07-11 18:34:18
+5185,Prairie Manufacturing,prairiemanufacturing.example,Industrial,1-49,3790000,Portland,OR,,2024-08-25 07:03:10
+5186,Evergreen Outfitters,evergreenoutfitters.example,E-commerce Retail,50-199,11840000,Atlanta,GA,,2023-11-28 10:55:22
+5187,Riverbend Naturals Co,riverbendnaturals.example,Health & Beauty,50-199,13790000,Chicago,IL,,2025-07-30 09:15:09
+5188,Cedar Brewing Co,cedarbrewing.example,Food & Beverage,500-999,172790000,Sacramento,CA,107,2023-08-22 10:36:46
+5189,Maple Pharma LLC,maplepharma.example,Pharmaceutical,50-199,18880000,Charlotte,NC,,2025-01-21 12:05:25
+5190,Oakmont Pet Co LLC,oakmontpetco.example,E-commerce Retail,1-49,2220000,Atlanta,GA,,2024-07-14 13:53:41
+5191,Bayview Home Co,bayviewhome.example,E-commerce Retail,50-199,17530000,Sacramento,CA,,2025-03-07 15:48:25
+5192,Northgate Brewing,northgatebrewing.example,Food & Beverage,1-49,3600000,Charlotte,NC,,2025-02-10 07:32:28
+5193,Clearwater Supply Inc,clearwatersupply.example,Industrial,1-49,3640000,Chicago,IL,,2024-12-20 13:23:48
+5194,Keystone Goods Inc,keystonegoods.example,E-commerce Retail,1-49,3470000,Chicago,IL,,2024-08-04 12:09:38
+5195,Maple Logistics LLC,maplelogistics.example,3PL & Fulfillment,50-199,25680000,Indianapolis,IN,,2024-04-04 10:53:32
+5196,Westfield Home Co,westfieldhome.example,E-commerce Retail,50-199,15560000,Columbus,OH,,2025-08-12 21:37:19
+5197,Foxglove Foods,foxglovefoods.example,Food & Beverage,1-49,6280000,Nashville,TN,,2024-04-19 13:46:03
+5198,Sunrise Home LLC,sunrisehome.example,E-commerce Retail,50-199,24340000,Minneapolis,MN,,2024-11-08 08:43:15
+5199,Harbor Bakery LLC,harborbakery.example,Food & Beverage,1-49,2670000,Atlanta,GA,,2023-12-26 08:32:49
+5200,Willow Brewing LLC,willowbrewing.example,Food & Beverage,50-199,28760000,Charlotte,NC,,2024-07-31 12:20:11
+5201,Bayview Supply,bayviewsupply.example,Industrial,1-49,4460000,Dallas,TX,,2025-04-16 19:19:49
+5202,Granite Pharma,granitepharma.example,Pharmaceutical,50-199,27490000,Atlanta,GA,,2023-09-10 15:18:07
+5203,Sunrise Goods,sunrisegoods.example,E-commerce Retail,200-499,83100000,Milwaukee,WI,,2025-02-08 05:45:05
+5204,Juniper Home LLC,juniperhome.example,E-commerce Retail,1-49,6110000,Charlotte,NC,,2023-12-21 09:06:39
+5205,Juniper Labs LLC,juniperlabs.example,Pharmaceutical,1-49,2990000,Pittsburgh,PA,,2025-04-08 06:26:21
+5206,Cedar Naturals Inc,cedarnaturals.example,Health & Beauty,1000+,404240000,Louisville,KY,108,2024-08-01 14:48:18
+5207,Maple Manufacturing Inc,maplemanufacturing.example,Industrial,500-999,203680000,Chicago,IL,107,2025-06-06 11:53:11
+5208,Coastal Brewing,coastalbrewing.example,Food & Beverage,200-499,79430000,Chicago,IL,,2025-02-09 17:00:19
+5209,Sunrise Bakery Co,sunrisebakery.example,Food & Beverage,1-49,4390000,Louisville,KY,,2024-07-15 18:08:54
+5210,Silverleaf Pharma Inc,silverleafpharma.example,Pharmaceutical,50-199,21840000,Minneapolis,MN,,2023-11-28 08:47:21
+5211,Foxglove Manufacturing LLC,foxglovemanufacturing.example,Industrial,1-49,5950000,Sacramento,CA,,2023-08-09 11:20:05
+5212,Riverbend Bakery LLC,riverbendbakery.example,Food & Beverage,1000+,917640000,Phoenix,AZ,107,2025-03-10 10:28:48
+5213,Silverleaf Logistics Co,silverleaflogistics.example,3PL & Fulfillment,50-199,14180000,Indianapolis,IN,,2024-11-29 14:03:42
+5214,Granite Cosmetics,granitecosmetics.example,Health & Beauty,200-499,88590000,Milwaukee,WI,,2023-10-06 10:07:40
+5215,Coastal Manufacturing Co,coastalmanufacturing.example,Industrial,50-199,11640000,Dallas,TX,,2025-06-29 11:38:23
+5216,Clearwater Labs Inc,clearwaterlabs.example,Pharmaceutical,50-199,16160000,Charlotte,NC,,2024-05-04 07:53:35
+5217,Aspen Pharma LLC,aspenpharma.example,Pharmaceutical,1-49,3940000,Sacramento,CA,,2024-01-06 09:37:31
+5218,Foxglove Brewing,foxglovebrewing.example,Food & Beverage,1-49,4480000,Denver,CO,,2024-05-09 11:51:19
+5219,Juniper Foods,juniperfoods.example,Food & Beverage,1-49,2960000,Columbus,OH,,2025-09-19 05:22:44
+5220,Coastal Coffee Roasters,coastalcoffeeroasters.example,Food & Beverage,1-49,5380000,Denver,CO,,2023-10-10 14:46:41
+5221,Evergreen Goods,evergreengoods.example,E-commerce Retail,1-49,5850000,Louisville,KY,,2025-07-19 14:22:07
+5222,Pioneer Goods LLC,pioneergoods.example,E-commerce Retail,200-499,30230000,Dallas,TX,,2025-11-09 21:29:43
+5223,Stonebridge Labs LLC,stonebridgelabs.example,Pharmaceutical,50-199,12730000,Chicago,IL,,2023-11-21 15:02:51
+5224,Ironwood Pharma Inc,ironwoodpharma.example,Pharmaceutical,1-49,4630000,Columbus,OH,,2023-12-13 17:15:47
+5225,Harbor Goods,harborgoods.example,E-commerce Retail,1-49,5800000,Dallas,TX,,2025-10-06 08:18:14
+5226,Stonebridge Logistics Co,stonebridgelogistics.example,3PL & Fulfillment,1-49,6340000,Pittsburgh,PA,,2024-06-17 09:19:17
+5227,Harbor Cosmetics,harborcosmetics.example,Health & Beauty,50-199,15820000,Columbus,OH,,2024-02-13 14:50:33
+5228,Copper Naturals Co,coppernaturals.example,Health & Beauty,50-199,18380000,Kansas City,MO,,2023-07-17 09:54:45
+5229,Redline Pet Co Inc,redlinepetco.example,E-commerce Retail,50-199,20030000,Louisville,KY,,2025-07-18 11:16:13
+5230,Willow Fulfillment Inc,willowfulfillment.example,3PL & Fulfillment,50-199,10020000,Sacramento,CA,,2024-11-11 14:38:02
+5231,Willow Coffee Roasters LLC,willowcoffeeroasters.example,Food & Beverage,200-499,74320000,Indianapolis,IN,,2025-04-24 12:55:58
+5232,Coastal Foods LLC,coastalfoods.example,Food & Beverage,500-999,113230000,Louisville,KY,108,2025-03-29 14:45:13
+5233,Riverbend Labs Co,riverbendlabs.example,Pharmaceutical,200-499,65220000,Denver,CO,,2024-11-30 10:23:32
+5234,Evergreen Bakery,evergreenbakery.example,Food & Beverage,200-499,43410000,Atlanta,GA,,2025-01-16 11:36:55
+5235,Ironwood Naturals Inc,ironwoodnaturals.example,Health & Beauty,1-49,4550000,Milwaukee,WI,,2024-10-01 09:12:21
+5236,Ironwood Goods LLC,ironwoodgoods.example,E-commerce Retail,50-199,22560000,Nashville,TN,,2025-03-14 15:31:46
+5237,Juniper Fulfillment LLC,juniperfulfillment.example,3PL & Fulfillment,1-49,2810000,Charlotte,NC,,2024-05-26 22:03:33
+5238,Harbor Coffee Roasters Inc,harborcoffeeroasters.example,Food & Beverage,200-499,85610000,Denver,CO,,2025-04-10 06:09:00
+5239,Lakeshore Pet Co Co,lakeshorepetco.example,E-commerce Retail,1-49,6110000,Nashville,TN,,2024-07-26 14:01:00
+5240,Westfield Outfitters Inc,westfieldoutfitters.example,E-commerce Retail,1-49,4360000,Minneapolis,MN,,2025-02-12 02:52:44
+5241,Foxglove Cosmetics Inc,foxglovecosmetics.example,Health & Beauty,500-999,137710000,Charlotte,NC,108,2023-08-21 10:50:25
+5242,Riverbend Pet Co LLC,riverbendpetco.example,E-commerce Retail,1000+,751470000,Dallas,TX,107,2024-02-02 22:41:48
+5243,Riverbend Goods,riverbendgoods.example,E-commerce Retail,50-199,9190000,Columbus,OH,,2025-06-10 07:54:27
+5244,Pioneer Logistics Inc,pioneerlogistics.example,3PL & Fulfillment,1000+,796490000,Indianapolis,IN,108,2025-09-15 10:36:15
+5245,Foxglove Coffee Roasters Co,foxglovecoffeeroasters.example,Food & Beverage,1-49,5690000,Phoenix,AZ,,2024-12-19 13:39:38
+5246,Foxglove Pet Co,foxglovepetco.example,E-commerce Retail,1-49,3650000,Charlotte,NC,,2025-05-26 14:42:24
+5247,Foxglove Labs Inc,foxglovelabs.example,Pharmaceutical,1-49,5130000,Chicago,IL,,2024-02-22 08:24:20
+5248,Northgate Bakery Inc,northgatebakery.example,Food & Beverage,1-49,3580000,Atlanta,GA,,2025-03-01 07:05:11
+5249,Westfield Coffee Roasters Co,westfieldcoffeeroasters.example,Food & Beverage,500-999,171930000,Columbus,OH,107,2023-11-21 18:57:15
+5250,Sunrise Cosmetics,sunrisecosmetics.example,Health & Beauty,1-49,3180000,Dallas,TX,,2025-07-06 06:27:17
+5251,Copper Manufacturing,coppermanufacturing.example,Industrial,200-499,92320000,Atlanta,GA,,2023-11-25 14:38:39
+5252,Granite Foods,granitefoods.example,Food & Beverage,50-199,24920000,Nashville,TN,,2024-12-30 11:27:52
+5253,Keystone Pharma,keystonepharma.example,Pharmaceutical,50-199,28180000,Louisville,KY,,2025-02-07 15:40:31
+5254,Sunrise Labs Co,sunriselabs.example,Pharmaceutical,50-199,16780000,Portland,OR,,2025-08-08 19:12:37
+5255,Westfield Cosmetics Inc,westfieldcosmetics.example,Health & Beauty,1000+,767520000,Phoenix,AZ,108,2023-09-08 09:44:04
+5256,Redline Manufacturing LLC,redlinemanufacturing.example,Industrial,1-49,3860000,Chicago,IL,,2024-11-11 07:38:30
+5257,Westfield Brewing Co,westfieldbrewing.example,Food & Beverage,200-499,69190000,Portland,OR,,2025-09-06 07:15:42
+5258,Pioneer Brewing,pioneerbrewing.example,Food & Beverage,1000+,825510000,Atlanta,GA,107,2025-11-22 07:14:32
+5259,Northgate Foods,northgatefoods.example,Food & Beverage,1-49,6230000,Denver,CO,,2025-08-06 16:46:09
+5260,Maple Pet Co LLC,maplepetco.example,E-commerce Retail,50-199,10930000,Atlanta,GA,,2023-11-24 14:20:04
+5261,Granite Brewing Inc,granitebrewing.example,Food & Beverage,1-49,2480000,Atlanta,GA,,2023-09-05 08:47:15
+5262,Prairie Cosmetics LLC,prairiecosmetics.example,Health & Beauty,50-199,9580000,Denver,CO,,2024-03-14 17:28:37
+5263,Copper Goods Inc,coppergoods.example,E-commerce Retail,200-499,79650000,Dallas,TX,,2023-08-27 16:36:06
+5264,Northgate Logistics LLC,northgatelogistics.example,3PL & Fulfillment,50-199,26080000,Dallas,TX,,2024-06-10 20:20:38
+5265,Northgate Fulfillment,northgatefulfillment.example,3PL & Fulfillment,50-199,22980000,Portland,OR,,2025-02-01 18:37:05
+5266,Bayview Naturals Co,bayviewnaturals.example,Health & Beauty,1-49,2810000,Atlanta,GA,,2023-12-23 08:24:26
+5267,Keystone Naturals,keystonenaturals.example,Health & Beauty,50-199,19640000,Phoenix,AZ,,2024-02-11 19:11:35
+5268,Granite Naturals LLC,granitenaturals.example,Health & Beauty,50-199,10060000,Phoenix,AZ,,2024-11-30 20:31:08
+5269,Lakeshore Goods,lakeshoregoods.example,E-commerce Retail,50-199,23060000,Phoenix,AZ,,2024-09-04 12:05:36
+5270,Summit Labs Co,summitlabs.example,Pharmaceutical,1-49,3270000,Dallas,TX,,2023-09-25 11:47:49
+5271,Westfield Bakery Inc,westfieldbakery.example,Food & Beverage,1-49,6360000,Charlotte,NC,,2024-05-26 16:02:48
+5272,Juniper Pet Co LLC,juniperpetco.example,E-commerce Retail,1000+,847850000,Chicago,IL,107,2025-02-01 17:02:28
+5273,Silverleaf Fulfillment Inc,silverleaffulfillment.example,3PL & Fulfillment,50-199,24360000,Louisville,KY,,2025-04-04 09:47:37
+5274,Highland Fulfillment,highlandfulfillment.example,3PL & Fulfillment,1-49,2910000,Chicago,IL,,2025-05-05 16:36:22
+5275,Westfield Supply LLC,westfieldsupply.example,Industrial,50-199,14730000,Minneapolis,MN,,2025-03-04 20:32:57
+5276,Redline Outfitters Inc,redlineoutfitters.example,E-commerce Retail,1000+,383750000,Sacramento,CA,107,2025-03-22 08:20:53
+5277,Brightwater Naturals Co,brightwaternaturals.example,Health & Beauty,50-199,10500000,Atlanta,GA,,2023-09-11 17:05:25
+5278,Evergreen Home Co,evergreenhome.example,E-commerce Retail,50-199,25770000,Sacramento,CA,,2025-08-29 15:29:40
+5279,Lakeshore Outfitters LLC,lakeshoreoutfitters.example,E-commerce Retail,50-199,14620000,Atlanta,GA,,2024-05-21 13:36:54
+5280,Brightwater Logistics Inc,brightwaterlogistics.example,3PL & Fulfillment,1-49,5680000,Nashville,TN,,2025-11-16 07:54:10
+5281,Pioneer Supply Inc,pioneersupply.example,Industrial,200-499,54540000,Dallas,TX,,2024-02-07 08:25:40
+5282,Copper Coffee Roasters Inc,coppercoffeeroasters.example,Food & Beverage,1-49,2580000,Phoenix,AZ,,2025-04-15 12:28:00
+5283,Summit Logistics Inc,summitlogistics.example,3PL & Fulfillment,1000+,387240000,Denver,CO,107,2025-04-12 10:46:51
+5284,Cedar Bakery Co,cedarbakery.example,Food & Beverage,50-199,16580000,Atlanta,GA,,2023-08-23 15:08:41
+5285,Willow Pharma Inc,willowpharma.example,Pharmaceutical,500-999,114390000,Chicago,IL,108,2024-12-08 20:20:50
+5286,Clearwater Foods Co,clearwaterfoods.example,Food & Beverage,1-49,2830000,Indianapolis,IN,,2024-10-27 09:03:50
+5287,Brightwater Goods Inc,brightwatergoods.example,E-commerce Retail,1-49,2310000,Nashville,TN,,2025-11-20 22:59:20
+5288,Redline Goods,redlinegoods.example,E-commerce Retail,50-199,24100000,Minneapolis,MN,,2023-10-06 07:37:04
+5289,Lakeshore Brewing Inc,lakeshorebrewing.example,Food & Beverage,500-999,146720000,Denver,CO,108,2024-09-25 15:05:40
+5290,Westfield Naturals Co,westfieldnaturals.example,Health & Beauty,1-49,6050000,Columbus,OH,,2023-08-28 08:20:25
+5291,Sunrise Coffee Roasters Co,sunrisecoffeeroasters.example,Food & Beverage,200-499,85870000,Minneapolis,MN,,2025-10-04 09:59:27
+5292,Keystone Brewing Co,keystonebrewing.example,Food & Beverage,200-499,41590000,Nashville,TN,,2025-11-20 15:44:00
+5293,Northgate Supply LLC,northgatesupply.example,Industrial,50-199,26290000,Kansas City,MO,,2023-11-13 17:49:57
+5294,Harbor Home LLC,harborhome.example,E-commerce Retail,50-199,11040000,Dallas,TX,,2024-04-24 14:07:14
+5295,Harbor Foods LLC,harborfoods.example,Food & Beverage,1-49,6050000,Atlanta,GA,,2025-06-02 19:54:02
+5296,Ironwood Logistics LLC,ironwoodlogistics.example,3PL & Fulfillment,50-199,14370000,Minneapolis,MN,,2025-09-14 13:07:32
+5297,Bayview Brewing LLC,bayviewbrewing.example,Food & Beverage,1-49,2200000,Charlotte,NC,,2024-10-18 06:29:55
+5298,Westfield Pet Co Inc,westfieldpetco.example,E-commerce Retail,50-199,24530000,Dallas,TX,,2023-11-06 14:29:23
+5299,Prairie Foods Co,prairiefoods.example,Food & Beverage,1-49,5740000,Nashville,TN,,2023-11-19 10:13:33
+5300,Ironwood Outfitters,ironwoodoutfitters.example,E-commerce Retail,1000+,393970000,Louisville,KY,108,2025-08-29 05:14:57
+5301,Willow Outfitters Co,willowoutfitters.example,E-commerce Retail,50-199,20500000,Kansas City,MO,,2024-07-03 08:52:25
+5302,Highland Logistics Co,highlandlogistics.example,3PL & Fulfillment,50-199,27680000,Dallas,TX,,2025-07-16 16:37:06
+5303,Redline Bakery LLC,redlinebakery.example,Food & Beverage,50-199,11390000,Atlanta,GA,,2024-12-01 20:13:28
+5304,Granite Pet Co Co,granitepetco.example,E-commerce Retail,500-999,249900000,Chicago,IL,108,2023-08-09 15:38:02
+5305,Lakeshore Logistics LLC,lakeshorelogistics.example,3PL & Fulfillment,1-49,3570000,Dallas,TX,,2024-06-25 06:19:16
+5306,Stonebridge Cosmetics Inc,stonebridgecosmetics.example,Health & Beauty,1000+,666930000,Sacramento,CA,107,2025-08-28 11:51:50
+5307,Summit Brewing LLC,summitbrewing.example,Food & Beverage,1-49,3640000,Sacramento,CA,,2024-02-26 19:05:37
+5308,Sunrise Supply Inc,sunrisesupply.example,Industrial,1-49,5970000,Columbus,OH,,2024-09-04 16:05:57
+5309,Stonebridge Goods,stonebridgegoods.example,E-commerce Retail,1-49,2760000,Minneapolis,MN,,2025-04-27 18:17:17
+5310,Harbor Labs Co,harborlabs.example,Pharmaceutical,50-199,18480000,Pittsburgh,PA,,2025-09-04 09:08:26
+5311,Lakeshore Labs Inc,lakeshorelabs.example,Pharmaceutical,1000+,537010000,Portland,OR,108,2024-12-15 18:32:20
+5312,Riverbend Supply LLC,riverbendsupply.example,Industrial,1-49,2130000,Indianapolis,IN,,2023-08-25 16:03:51
+5313,Brightwater Fulfillment LLC,brightwaterfulfillment.example,3PL & Fulfillment,1000+,733530000,Chicago,IL,108,2024-06-04 16:58:47
+5314,Pioneer Labs Co,pioneerlabs.example,Pharmaceutical,200-499,90320000,Minneapolis,MN,,2025-11-04 15:22:36
+5315,Sunrise Pharma,sunrisepharma.example,Pharmaceutical,50-199,9750000,Chicago,IL,,2025-10-06 09:14:01
+5316,Oakmont Home Inc,oakmonthome.example,E-commerce Retail,50-199,24970000,Indianapolis,IN,,2024-12-19 15:58:51
+5317,Highland Goods Inc,highlandgoods.example,E-commerce Retail,50-199,28320000,Atlanta,GA,,2023-11-14 20:50:40
+5318,Pioneer Fulfillment LLC,pioneerfulfillment.example,3PL & Fulfillment,200-499,54970000,Portland,OR,,2023-11-12 14:08:11
+5319,Coastal Home LLC,coastalhome.example,E-commerce Retail,50-199,15870000,Columbus,OH,,2025-01-09 08:56:05
+5320,Ironwood Coffee Roasters Co,ironwoodcoffeeroasters.example,Food & Beverage,1-49,2010000,Chicago,IL,,2024-11-02 11:26:10
+5321,Northgate Goods Inc,northgategoods.example,E-commerce Retail,200-499,68150000,Portland,OR,,2023-10-18 14:10:28
+5322,Cedar Coffee Roasters Co,cedarcoffeeroasters.example,Food & Beverage,1-49,5220000,Atlanta,GA,,2024-05-21 19:05:21
+5323,Highland Foods,highlandfoods.example,Food & Beverage,500-999,266170000,Chicago,IL,107,2025-10-09 07:13:12
+5324,Bayview Manufacturing Co,bayviewmanufacturing.example,Industrial,1-49,4520000,Columbus,OH,,2023-07-26 12:03:23
+5325,Stonebridge Home LLC,stonebridgehome.example,E-commerce Retail,1-49,4810000,Dallas,TX,,2025-09-10 12:07:19
+5326,Brightwater Home Co,brightwaterhome.example,E-commerce Retail,1-49,2810000,Charlotte,NC,,2024-11-07 10:28:02
+5327,Evergreen Supply LLC,evergreensupply.example,Industrial,200-499,39970000,Indianapolis,IN,,2023-12-20 14:05:42
+5328,Brightwater Manufacturing Inc,brightwatermanufacturing.example,Industrial,50-199,9690000,Sacramento,CA,,2024-04-27 18:51:36
+5329,Pioneer Cosmetics LLC,pioneercosmetics.example,Health & Beauty,200-499,57940000,Chicago,IL,,2024-01-03 11:52:40
+5330,Westfield Logistics Co,westfieldlogistics.example,3PL & Fulfillment,50-199,9240000,Milwaukee,WI,,2023-12-16 14:33:50
+5331,Copper Bakery,copperbakery.example,Food & Beverage,1-49,4560000,Indianapolis,IN,,2025-08-22 19:36:49
+5332,Cedar Manufacturing Co,cedarmanufacturing.example,Industrial,500-999,219650000,Dallas,TX,108,2025-10-25 08:25:09
+5333,Aspen Logistics LLC,aspenlogistics.example,3PL & Fulfillment,1-49,3180000,Phoenix,AZ,,2024-11-16 03:52:50
+5334,Silverleaf Home Inc,silverleafhome.example,E-commerce Retail,1000+,498320000,Dallas,TX,108,2023-10-02 16:17:46
+5335,Clearwater Fulfillment Inc,clearwaterfulfillment.example,3PL & Fulfillment,50-199,15160000,Chicago,IL,,2024-07-02 11:49:54
+5336,Pioneer Pharma LLC,pioneerpharma.example,Pharmaceutical,200-499,60130000,Dallas,TX,,2024-11-28 15:17:23
+5337,Oakmont Goods Inc,oakmontgoods.example,E-commerce Retail,200-499,62260000,Dallas,TX,,2024-09-02 08:55:30
+5338,Sunrise Fulfillment Co,sunrisefulfillment.example,3PL & Fulfillment,1-49,5300000,Pittsburgh,PA,,2023-12-28 07:01:24
+5339,Willow Labs LLC,willowlabs.example,Pharmaceutical,200-499,57030000,Dallas,TX,,2025-11-12 17:49:43
+5340,Summit Home LLC,summithome.example,E-commerce Retail,50-199,9170000,Indianapolis,IN,,2025-03-19 13:19:45
+5341,Highland Supply,highlandsupply.example,Industrial,500-999,180880000,Sacramento,CA,107,2024-08-12 10:33:52
+5342,Summit Fulfillment Co,summitfulfillment.example,3PL & Fulfillment,1-49,2280000,Chicago,IL,,2025-02-22 14:55:17
+5343,Oakmont Labs Inc,oakmontlabs.example,Pharmaceutical,200-499,69600000,Portland,OR,,2024-01-26 10:08:46
+5344,Granite Supply,granitesupply.example,Industrial,50-199,20540000,Kansas City,MO,,2024-04-26 16:21:46
+5345,Highland Labs,highlandlabs.example,Pharmaceutical,500-999,190450000,Nashville,TN,107,2023-07-26 14:35:11
+5346,Granite Bakery,granitebakery.example,Food & Beverage,1-49,5560000,Dallas,TX,,2023-10-13 18:43:57
+5347,Ironwood Fulfillment LLC,ironwoodfulfillment.example,3PL & Fulfillment,200-499,82010000,Atlanta,GA,,2024-12-28 10:37:18
+5348,Brightwater Brewing Inc,brightwaterbrewing.example,Food & Beverage,50-199,11370000,Chicago,IL,,2024-01-05 10:19:26
+5349,Sunrise Pet Co LLC,sunrisepetco.example,E-commerce Retail,50-199,24420000,Minneapolis,MN,,2024-07-21 10:11:20
+5350,Prairie Brewing Inc,prairiebrewing.example,Food & Beverage,50-199,24320000,Dallas,TX,,2024-04-21 15:31:50
+5351,Clearwater Coffee Roasters LLC,clearwatercoffeeroasters.example,Food & Beverage,50-199,16990000,Nashville,TN,,2024-08-01 10:02:34
+5352,Lakeshore Fulfillment Inc,lakeshorefulfillment.example,3PL & Fulfillment,500-999,195140000,Kansas City,MO,107,2024-01-10 00:46:15
+5353,Cedar Goods Co,cedargoods.example,E-commerce Retail,1-49,3310000,Sacramento,CA,,2025-02-08 11:33:38
+5354,Oakmont Logistics,oakmontlogistics.example,3PL & Fulfillment,500-999,157860000,Louisville,KY,108,2024-11-30 15:10:58
+5355,Lakeshore Foods LLC,lakeshorefoods.example,Food & Beverage,1-49,5490000,Minneapolis,MN,,2024-11-13 17:16:49
+5356,Granite Outfitters Inc,graniteoutfitters.example,E-commerce Retail,200-499,69970000,Dallas,TX,,2025-07-15 11:57:06
+5357,Brightwater Pharma LLC,brightwaterpharma.example,Pharmaceutical,200-499,94230000,Sacramento,CA,,2024-12-01 15:18:10
+5358,Maple Labs Inc,maplelabs.example,Pharmaceutical,1-49,2490000,Chicago,IL,,2024-04-24 14:09:05
+5359,Evergreen Manufacturing Co,evergreenmanufacturing.example,Industrial,50-199,12460000,Chicago,IL,,2025-10-23 17:23:51
+5360,Bayview Cosmetics Co,bayviewcosmetics.example,Health & Beauty,50-199,21310000,Phoenix,AZ,,2023-11-13 07:52:21
+5361,Pioneer Bakery,pioneerbakery.example,Food & Beverage,50-199,25550000,Phoenix,AZ,,2023-12-27 17:51:26
+5362,Highland Brewing LLC,highlandbrewing.example,Food & Beverage,1-49,4120000,Pittsburgh,PA,,2024-04-29 14:11:39
+5363,Willow Naturals,willownaturals.example,Health & Beauty,500-999,171430000,Chicago,IL,107,2025-09-29 09:20:00
+5364,Copper Labs,copperlabs.example,Pharmaceutical,50-199,16620000,Minneapolis,MN,,2023-07-27 16:57:39
+5365,Willow Home LLC,willowhome.example,E-commerce Retail,1-49,3060000,Phoenix,AZ,,2025-02-21 06:14:35
+5366,Prairie Goods,prairiegoods.example,E-commerce Retail,200-499,59320000,Columbus,OH,,2024-04-25 11:54:31
+5367,Cedar Home Inc,cedarhome.example,E-commerce Retail,1-49,4450000,Denver,CO,,2025-12-02 16:50:38
+5368,Keystone Manufacturing LLC,keystonemanufacturing.example,Industrial,200-499,52500000,Phoenix,AZ,,2023-08-10 06:14:54
+5369,Highland Bakery Inc,highlandbakery.example,Food & Beverage,500-999,252720000,Phoenix,AZ,108,2025-08-15 09:12:12
+5370,Stonebridge Pharma Co,stonebridgepharma.example,Pharmaceutical,1-49,6080000,Denver,CO,,2023-07-29 14:07:49
+5371,Oakmont Brewing,oakmontbrewing.example,Food & Beverage,200-499,63550000,Phoenix,AZ,,2025-06-04 14:11:46
+5372,Silverleaf Goods Co,silverleafgoods.example,E-commerce Retail,1000+,388030000,Phoenix,AZ,108,2024-03-26 15:47:32
+5373,Highland Pharma LLC,highlandpharma.example,Pharmaceutical,1-49,5020000,Minneapolis,MN,,2024-01-14 08:45:41
+5374,Clearwater Cosmetics Co,clearwatercosmetics.example,Health & Beauty,200-499,34090000,Chicago,IL,,2023-09-21 09:48:34
+5375,Juniper Goods LLC,junipergoods.example,E-commerce Retail,50-199,22780000,Portland,OR,,2023-12-24 14:59:24
+5376,Riverbend Outfitters Co,riverbendoutfitters.example,E-commerce Retail,1000+,790820000,Columbus,OH,107,2024-03-07 17:55:55
+5377,Riverbend Brewing,riverbendbrewing.example,Food & Beverage,1-49,2710000,Dallas,TX,,2023-07-20 09:21:29
+5378,Highland Naturals Inc,highlandnaturals.example,Health & Beauty,1-49,2220000,Atlanta,GA,,2024-03-02 14:42:19
+5379,Maple Fulfillment Co,maplefulfillment.example,3PL & Fulfillment,1-49,4330000,Kansas City,MO,,2024-05-07 16:41:00
+5380,Harbor Logistics,harborlogistics.example,3PL & Fulfillment,500-999,166400000,Milwaukee,WI,108,2025-11-07 18:52:49
+5381,Cedar Cosmetics Inc,cedarcosmetics.example,Health & Beauty,50-199,21460000,Dallas,TX,,2025-04-28 17:27:53
+5382,Cedar Pharma,cedarpharma.example,Pharmaceutical,50-199,23790000,Milwaukee,WI,,2025-06-28 03:45:21
+5383,Coastal Supply,coastalsupply.example,Industrial,50-199,17570000,Nashville,TN,,2025-11-15 11:07:34
+5384,Clearwater Brewing Inc,clearwaterbrewing.example,Food & Beverage,50-199,14740000,Charlotte,NC,,2023-12-31 10:05:18
+5385,Clearwater Pet Co,clearwaterpetco.example,E-commerce Retail,50-199,18380000,Nashville,TN,,2024-06-04 09:47:25
+5386,Lakeshore Bakery LLC,lakeshorebakery.example,Food & Beverage,200-499,33590000,Indianapolis,IN,,2023-10-25 19:35:29
+5387,Prairie Coffee Roasters Co,prairiecoffeeroasters.example,Food & Beverage,200-499,43030000,Dallas,TX,,2024-04-17 12:21:22
+5388,Maple Home,maplehome.example,E-commerce Retail,50-199,22730000,Nashville,TN,,2025-06-29 13:23:51
+5389,Pioneer Foods Co,pioneerfoods.example,Food & Beverage,1-49,5260000,Dallas,TX,,2024-09-12 09:23:08
+5390,Brightwater Bakery LLC,brightwaterbakery.example,Food & Beverage,50-199,14560000,Columbus,OH,,2023-08-09 08:34:12
+5391,Juniper Coffee Roasters Inc,junipercoffeeroasters.example,Food & Beverage,200-499,83630000,Nashville,TN,,2024-04-19 11:37:13
+5392,Bayview Labs LLC,bayviewlabs.example,Pharmaceutical,200-499,40510000,Chicago,IL,,2024-05-02 20:42:55
+5393,Ironwood Home LLC,ironwoodhome.example,E-commerce Retail,1-49,2190000,Atlanta,GA,,2025-05-05 12:50:23
+5394,Cedar Supply Co,cedarsupply.example,Industrial,50-199,16460000,Indianapolis,IN,,2024-11-10 10:41:57
+5395,Stonebridge Coffee Roasters Co,stonebridgecoffeeroasters.example,Food & Beverage,50-199,19220000,Pittsburgh,PA,,2024-12-06 16:22:31
+5396,Foxglove Home Inc,foxglovehome.example,E-commerce Retail,50-199,12280000,Chicago,IL,,2025-09-15 12:17:13
+5397,Keystone Bakery LLC,keystonebakery.example,Food & Beverage,50-199,11240000,Atlanta,GA,,2024-01-11 12:13:37
+5398,Silverleaf Cosmetics,silverleafcosmetics.example,Health & Beauty,50-199,9370000,Indianapolis,IN,,2023-11-27 15:52:18
+5399,Aspen Foods,aspenfoods.example,Food & Beverage,50-199,9860000,Atlanta,GA,,2024-06-08 11:51:30
+5400,Summit Foods Inc,summitfoods.example,Food & Beverage,50-199,13070000,Atlanta,GA,,2023-09-01 10:23:06

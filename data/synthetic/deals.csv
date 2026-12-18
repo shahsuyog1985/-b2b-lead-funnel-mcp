@@ -1,0 +1,385 @@
+deal_id,deal_name,company_id,primary_contact_id,hubspot_owner_id,pipeline,dealstage,amount,created_at,close_date,closed_lost_reason
+9001,Blue Ridge Foods - Void Fill,5031,10006,104,default,closedlost,14500,2026-04-08 21:05:03,2026-06-05,Went with incumbent supplier
+9002,Cedar Supply Co - Void Fill,5394,10007,103,default,qualifiedtobuy,9700,2026-11-25 13:34:43,2027-01-24,
+9003,Clearwater Manufacturing - Mailers,5156,10008,102,default,closedwon,9300,2026-05-13 22:07:45,2026-07-02,
+9004,Prairie Supply LLC - Labels,5184,10013,101,default,closedlost,10000,2026-10-30 12:25:19,2026-12-10,Went with incumbent supplier
+9005,Summit Logistics Inc - Stretch Film,5283,10022,107,default,decisionmakerboughtin,83500,2026-10-29 16:12:48,2026-12-28,
+9006,Harbor Cosmetics - Stretch Film,5227,10024,101,default,presentationscheduled,8800,2026-11-19 07:05:40,2027-01-18,
+9007,Foxglove Manufacturing LLC - Mailers,5211,10029,103,default,contractsent,1800,2026-10-27 23:12:42,2026-12-26,
+9008,Aspen Pet Co LLC - Mailers,5070,10036,102,default,closedlost,35200,2026-10-17 20:20:46,2026-11-27,Lead time too long
+9009,Bayview Outfitters LLC - Void Fill,5115,10039,108,default,contractsent,34500,2026-10-23 15:05:54,2026-12-22,
+9010,Aspen Goods Co - Labels,5062,10049,101,default,closedlost,97500,2026-02-20 22:44:04,2026-04-12,Went with incumbent supplier
+9011,Highland Brewing LLC - Stretch Film,5362,10055,101,default,closedlost,4900,2026-09-16 00:44:35,2026-10-08,Went with incumbent supplier
+9012,Westfield Manufacturing Co - Corrugated,5178,10057,107,default,closedwon,45300,2026-09-02 18:24:32,2026-11-14,
+9013,Brightwater Foods Co - Stretch Film,5113,10059,108,default,decisionmakerboughtin,27900,2026-11-06 12:06:50,2027-01-05,
+9014,Oakmont Labs Inc - Stretch Film,5343,10073,101,default,closedlost,37200,2026-05-08 01:39:37,2026-07-10,Minimum order quantity
+9015,Riverbend Fulfillment Co - Corrugated,5165,10075,103,default,decisionmakerboughtin,20600,2026-11-04 13:53:56,2027-01-03,
+9016,Bayview Bakery Inc - Mailers,5067,10077,104,default,closedlost,11300,2026-09-18 14:44:34,2026-10-18,Went with incumbent supplier
+9017,Aspen Goods Co - Corrugated,5062,,103,default,closedwon,39900,2026-02-28 00:41:20,2026-04-22,
+9018,Evergreen Manufacturing Co - Labels,5359,10080,104,default,qualifiedtobuy,21100,2026-11-25 16:01:55,2027-01-24,
+9019,Cedar Naturals Inc - Labels,5206,10089,108,default,closedlost,62100,2026-06-12 23:37:01,2026-08-04,Minimum order quantity
+9020,Stonebridge Cosmetics Inc - Labels,5306,10092,107,default,closedwon,165100,2026-04-30 10:42:57,2026-05-27,
+9021,Prairie Logistics - Corrugated,5048,10099,103,default,closedlost,9300,2026-11-05 05:54:37,2026-12-12,Lead time too long
+9022,Stonebridge Cosmetics Inc - Void Fill,5306,10108,107,default,closedlost,132300,2026-10-23 06:52:38,2026-12-08,Price
+9023,Redline Foods Co - Labels,5119,10115,108,default,decisionmakerboughtin,38100,2026-11-05 02:55:24,2027-01-04,
+9024,Aspen Pet Co LLC - Stretch Film,5070,10131,102,default,closedwon,35300,2026-08-06 00:14:01,2026-09-24,
+9025,Riverbend Outfitters Co - Labels,5376,10132,107,default,closedlost,112000,2026-10-16 02:59:58,2026-11-19,Price
+9026,Lakeshore Outfitters LLC - Corrugated,5279,,103,default,contractsent,16300,2026-10-27 16:12:26,2026-12-26,
+9027,Aspen Outfitters Co - Corrugated,5086,10136,101,default,closedlost,18300,2026-09-25 01:36:31,2026-10-22,Lead time too long
+9028,Sunrise Goods - Void Fill,5203,10140,101,default,closedlost,31300,2026-06-10 01:17:53,2026-07-28,Went with incumbent supplier
+9029,Clearwater Coffee Roasters LLC - Stretch Film,5351,10142,104,default,closedlost,9800,2026-05-24 19:26:35,2026-07-18,Price
+9030,Highland Foods - Mailers,5323,10153,107,default,closedlost,10200,2026-06-30 04:27:47,2026-08-14,Price
+9031,Northgate Labs - Labels,5159,10154,107,default,closedwon,49900,2026-09-09 21:35:41,2026-10-21,
+9032,Bayview Goods - Mailers,5066,10155,107,default,closedwon,150000,2026-02-25 08:08:39,2026-04-07,
+9033,Keystone Cosmetics Co - Labels,5171,10162,104,default,closedlost,11700,2026-10-14 05:19:08,2026-11-13,Went with incumbent supplier
+9034,Westfield Brewing Co - Labels,5257,10164,104,default,closedlost,38600,2026-07-02 19:10:13,2026-07-31,No decision
+9035,Evergreen Supply LLC - Void Fill,5327,10166,101,default,closedlost,14500,2026-09-19 22:55:45,2026-11-05,Price
+9036,Willow Labs LLC - Corrugated,5339,10172,103,default,closedlost,21300,2026-05-25 01:15:20,2026-06-29,Minimum order quantity
+9037,Highland Home LLC - Stretch Film,5167,10193,101,default,closedwon,41400,2026-06-05 08:35:00,2026-07-15,
+9038,Redline Labs - Labels,5056,10201,104,default,closedlost,52600,2026-08-15 04:59:03,2026-09-16,Minimum order quantity
+9039,Riverbend Home Inc - Labels,5058,10203,108,default,qualifiedtobuy,58500,2026-11-26 14:39:14,2027-01-25,
+9040,Ironwood Outfitters - Labels,5300,10205,108,default,closedwon,114800,2026-10-28 03:58:55,2026-11-25,
+9041,Redline Manufacturing LLC - Labels,5256,10206,102,default,closedlost,10000,2026-07-12 12:42:28,2026-08-11,Went with incumbent supplier
+9042,Redline Foods Co - Mailers,5119,10208,108,default,closedlost,41700,2026-05-16 13:28:33,2026-07-07,Price
+9043,Pioneer Logistics Inc - Stretch Film,5244,10218,108,default,closedlost,45800,2026-05-18 05:07:35,2026-06-29,Price
+9044,Oakmont Brewing - Stretch Film,5371,10222,102,default,closedwon,33000,2026-02-26 18:50:41,2026-03-28,
+9045,Coastal Goods - Mailers,5097,10223,107,default,closedlost,89300,2026-07-12 14:31:42,2026-08-20,Went with incumbent supplier
+9046,Willow Brewing LLC - Mailers,5200,10225,103,default,closedlost,8300,2026-08-18 17:26:30,2026-09-19,Price
+9047,Blue Ridge Fulfillment Inc - Corrugated,5164,10226,107,default,closedlost,40400,2026-04-27 22:11:46,2026-07-11,Minimum order quantity
+9048,Granite Fulfillment Inc - Labels,5169,10228,108,default,closedwon,89000,2026-02-03 06:50:59,2026-03-27,
+9049,Foxglove Outfitters Inc - Labels,5129,10230,103,default,closedlost,6500,2026-07-16 15:53:22,2026-09-26,Price
+9050,Foxglove Bakery - Corrugated,5111,10233,108,default,closedwon,27700,2026-09-26 11:52:12,2026-11-09,
+9051,Copper Fulfillment - Labels,5127,10235,108,default,closedwon,69900,2026-07-29 22:59:48,2026-10-08,
+9052,Highland Bakery Inc - Void Fill,5369,10238,108,default,closedlost,26100,2026-10-25 04:20:49,2026-12-11,Went with incumbent supplier
+9053,Silverleaf Goods Co - Corrugated,5372,10251,108,default,closedwon,159000,2026-04-09 14:57:49,2026-05-12,
+9054,Highland Pharma LLC - Mailers,5373,10270,103,default,closedlost,2600,2026-07-17 14:53:04,2026-09-27,Price
+9055,Foxglove Cosmetics Inc - Stretch Film,5241,10273,108,default,closedlost,46400,2026-05-03 10:48:22,2026-07-06,Price
+9056,Stonebridge Outfitters Inc - Void Fill,5158,10275,108,default,closedwon,42800,2026-09-26 13:39:49,2026-10-21,
+9057,Brightwater Foods Co - Corrugated,5113,10278,108,default,closedlost,32700,2026-07-27 17:02:42,2026-08-25,Minimum order quantity
+9058,Westfield Logistics Co - Void Fill,5330,10284,104,default,closedwon,8100,2026-09-21 14:10:32,2026-12-04,
+9059,Prairie Goods - Labels,5366,10293,102,default,decisionmakerboughtin,16200,2026-10-30 02:41:01,2026-12-29,
+9060,Riverbend Fulfillment Co - Labels,5165,10294,101,default,closedlost,17500,2026-01-20 07:47:51,2026-02-20,Price
+9061,Evergreen Cosmetics - Labels,5177,10298,108,default,closedlost,76800,2026-04-12 21:14:35,2026-06-25,Went with incumbent supplier
+9062,Prairie Brewing Inc - Corrugated,5350,10302,102,default,closedlost,12700,2026-07-20 22:42:31,2026-09-26,No decision
+9063,Coastal Pet Co Co - Mailers,5026,10303,101,default,closedwon,27500,2026-08-25 02:40:50,2026-09-25,
+9064,Westfield Home Co - Labels,5196,10310,101,default,closedwon,6900,2026-05-08 01:34:28,2026-06-07,
+9065,Highland Foods - Mailers,5323,10316,107,default,decisionmakerboughtin,130700,2026-11-01 13:52:37,2026-12-31,
+9066,Oakmont Brewing - Labels,5371,10318,102,default,closedwon,26000,2026-07-19 03:50:01,2026-08-31,
+9067,Keystone Brewing Co - Stretch Film,5292,10321,101,default,closedlost,16900,2026-09-23 22:17:00,2026-12-06,Price
+9068,Riverbend Pharma LLC - Corrugated,5094,10330,108,default,closedlost,119800,2026-06-11 03:23:19,2026-07-30,Minimum order quantity
+9069,Redline Pet Co Inc - Void Fill,5229,10343,104,default,closedlost,16600,2026-03-30 01:52:48,2026-05-03,Price
+9070,Willow Pharma Inc - Corrugated,5285,10349,108,default,qualifiedtobuy,252700,2026-11-22 22:44:17,2027-01-21,
+9071,Maple Fulfillment Co - Mailers,5379,10360,103,default,closedwon,3300,2026-07-28 01:26:53,2026-10-10,
+9072,Sunrise Pet Co LLC - Corrugated,5349,10363,103,default,presentationscheduled,15200,2026-11-11 08:01:09,2027-01-10,
+9073,Keystone Pet Co Co - Labels,5138,10365,101,default,closedlost,11200,2026-02-01 17:24:06,2026-04-13,Price
+9074,Granite Outfitters Inc - Mailers,5356,10370,101,default,closedlost,34100,2026-09-07 04:34:10,2026-10-08,Price
+9075,Blue Ridge Naturals LLC - Void Fill,5017,10373,102,default,decisionmakerboughtin,,2026-11-09 18:09:27,2027-01-08,
+9076,Highland Pharma LLC - Stretch Film,5373,10379,102,default,closedlost,11400,2026-06-02 11:04:39,2026-08-10,Price
+9077,Sunrise Naturals Co - Corrugated,5149,10386,101,default,closedlost,13000,2026-07-11 09:42:41,2026-08-17,Price
+9078,Blue Ridge Fulfillment Inc - Stretch Film,5164,10398,107,default,qualifiedtobuy,47700,2026-11-22 22:31:59,2027-01-21,
+9079,Lakeshore Naturals LLC - Void Fill,5179,10406,102,default,closedwon,52900,2026-04-27 12:36:17,2026-06-23,
+9080,Westfield Brewing Co - Void Fill,5257,10419,103,default,decisionmakerboughtin,27200,2026-10-30 19:01:34,2026-12-29,
+9081,Riverbend Fulfillment Co - Void Fill,5165,10429,101,default,qualifiedtobuy,25100,2026-11-26 00:21:45,2027-01-25,
+9082,Silverleaf Brewing Inc - Corrugated,5035,10463,101,default,closedwon,6200,2026-04-02 01:19:53,2026-05-27,
+9083,Keystone Brewing Co - Labels,5292,10466,104,default,closedlost,42100,2026-05-14 08:23:09,2026-07-25,Lead time too long
+9084,Prairie Cosmetics LLC - Labels,5262,10468,101,default,closedwon,6300,2026-05-11 23:54:09,2026-06-21,
+9085,Evergreen Outfitters - Stretch Film,5186,10487,103,default,closedlost,6200,2026-10-07 12:10:00,2026-11-01,Price
+9086,Clearwater Goods - Labels,5080,10493,108,default,closedlost,67700,2026-02-09 09:36:39,2026-03-22,Lead time too long
+9087,Harbor Cosmetics - Corrugated,5227,10500,101,default,closedlost,19300,2026-07-07 08:28:02,2026-09-15,No decision
+9088,Brightwater Logistics Inc - Void Fill,5280,10501,104,default,closedlost,6700,2026-02-12 17:10:53,2026-04-15,Went with incumbent supplier
+9089,Prairie Coffee Roasters Co - Mailers,5387,10503,101,default,closedlost,27000,2026-04-30 11:39:32,2026-06-06,Price
+9090,Brightwater Bakery LLC - Void Fill,5390,10507,104,default,closedwon,12900,2026-10-26 02:03:20,2026-12-12,
+9091,Redline Fulfillment LLC - Stretch Film,5015,10534,101,default,decisionmakerboughtin,5500,2026-11-07 06:08:29,2027-01-06,
+9092,Summit Pet Co - Mailers,5090,10536,104,default,contractsent,2400,2026-10-26 16:24:13,2026-12-25,
+9093,Riverbend Pet Co LLC - Corrugated,5242,10562,107,default,closedlost,117300,2026-10-05 10:44:39,2026-11-25,Went with incumbent supplier
+9094,Stonebridge Labs LLC - Stretch Film,5223,10573,104,default,presentationscheduled,20700,2026-11-14 13:19:56,2027-01-13,
+9095,Evergreen Naturals - Labels,5053,10577,103,default,closedlost,37000,2026-05-30 16:37:56,2026-06-21,Price
+9096,Oakmont Labs Inc - Void Fill,5343,10579,103,default,closedlost,22100,2026-10-11 13:34:44,2026-11-20,Went with incumbent supplier
+9097,Clearwater Cosmetics Co - Corrugated,5374,10585,103,default,closedwon,29900,2026-10-27 05:56:28,2026-11-17,
+9098,Willow Outfitters Co - Stretch Film,5301,10599,102,default,closedlost,7800,2026-08-23 08:40:23,2026-10-19,No decision
+9099,Westfield Manufacturing Co - Mailers,5178,10609,107,default,closedlost,63800,2026-03-15 20:41:31,2026-04-07,Price
+9100,Lakeshore Labs Inc - Corrugated,5311,10611,108,default,closedlost,97400,2026-10-20 04:54:24,2026-11-21,Lead time too long
+9101,Aspen Naturals - Stretch Film,5153,10621,102,default,closedwon,8800,2026-02-16 18:50:08,2026-03-26,
+9102,Prairie Foods Co - Labels,5299,10637,102,default,contractsent,1800,2026-10-22 15:16:43,2026-12-21,
+9103,Clearwater Manufacturing - Labels,5156,,101,default,closedwon,20100,2026-03-04 11:35:18,2026-04-18,
+9104,Lakeshore Goods - Corrugated,5269,10647,101,default,closedlost,11400,2026-04-05 12:11:35,2026-05-17,Went with incumbent supplier
+9105,Northgate Outfitters LLC - Stretch Film,5102,10650,101,default,closedwon,7400,2026-05-13 03:18:29,2026-07-05,
+9106,Redline Outfitters Inc - Mailers,5276,10659,107,default,closedwon,50000,2026-09-21 11:17:30,2026-11-15,
+9107,Clearwater Foods Co - Corrugated,5286,10673,103,default,closedlost,5100,2026-05-04 21:55:11,2026-06-13,No decision
+9108,Riverbend Outfitters Co - Corrugated,5376,10674,107,default,closedlost,166200,2026-10-06 01:50:04,2026-11-29,Price
+9109,Cedar Naturals Inc - Corrugated,5206,10682,108,default,closedlost,62000,2026-10-12 21:43:38,2026-11-29,Price
+9110,Brightwater Fulfillment LLC - Stretch Film,5313,10706,108,default,closedwon,105300,2026-02-24 04:04:07,2026-03-19,
+9111,Coastal Foods LLC - Mailers,5232,10707,108,default,closedlost,27400,2026-05-29 17:59:08,2026-07-30,Lead time too long
+9112,Coastal Cosmetics Inc - Corrugated,5028,10708,107,default,closedlost,61300,2026-05-31 15:51:40,2026-07-26,Minimum order quantity
+9113,Granite Pharma - Corrugated,5202,10711,104,default,closedlost,12500,2026-08-23 05:05:33,2026-10-12,Price
+9114,Evergreen Fulfillment Co - Corrugated,5174,10716,104,default,closedlost,15300,2026-04-10 22:25:44,2026-05-10,Price
+9115,Redline Coffee Roasters Co - Mailers,5152,10733,101,default,closedwon,34000,2026-11-11 12:42:05,2026-12-09,
+9116,Juniper Pet Co LLC - Labels,5272,10745,107,default,closedlost,215800,2026-02-04 23:38:47,2026-04-19,Minimum order quantity
+9117,Bayview Outfitters LLC - Stretch Film,5115,10752,108,default,closedwon,68800,2026-02-24 18:57:11,2026-04-25,
+9118,Willow Fulfillment Inc - Corrugated,5230,10763,103,default,closedlost,6200,2026-07-06 03:46:05,2026-08-26,Lead time too long
+9119,Northgate Fulfillment - Stretch Film,5265,10793,104,default,qualifiedtobuy,12600,2026-11-27 09:29:06,2027-01-26,
+9120,Coastal Foods LLC - Corrugated,5232,10794,108,default,closedwon,46600,2026-06-17 08:47:34,2026-07-25,
+9121,Clearwater Goods - Mailers,5080,10800,108,default,closedlost,77800,2026-09-08 19:08:28,2026-11-07,Price
+9122,Prairie Home Co - Mailers,5157,10803,101,default,qualifiedtobuy,6900,2026-11-24 23:13:36,2027-01-23,
+9123,Aspen Fulfillment Co - Void Fill,5140,10808,101,default,closedlost,56500,2026-10-03 22:18:41,2026-11-17,Went with incumbent supplier
+9124,Clearwater Fulfillment Inc - Stretch Film,5335,10814,101,default,closedwon,11900,2026-08-13 14:47:07,2026-09-24,
+9125,Evergreen Labs LLC - Mailers,5155,10815,104,default,closedwon,8500,2026-07-26 11:28:54,2026-09-26,
+9126,Bayview Cosmetics Co - Corrugated,5360,10818,102,default,closedlost,13800,2026-07-02 06:23:54,2026-08-22,No decision
+9127,Willow Labs LLC - Labels,5339,10823,102,default,closedwon,31300,2026-09-30 22:18:17,2026-11-10,
+9128,Clearwater Fulfillment Inc - Corrugated,5335,10825,106,default,closedlost,12500,2026-05-04 07:47:47,2026-06-10,Minimum order quantity
+9129,Brightwater Pharma LLC - Corrugated,5357,10832,101,default,qualifiedtobuy,,2026-11-27 07:47:35,2027-01-26,
+9130,Copper Naturals Co - Mailers,5228,10834,104,default,closedwon,14700,2026-06-09 01:13:47,2026-07-02,
+9131,Redline Labs - Labels,5056,10850,102,default,closedwon,34700,2026-06-26 05:39:45,2026-08-07,
+9132,Oakmont Coffee Roasters Co - Stretch Film,5143,10858,101,default,closedlost,20100,2026-08-02 14:25:44,2026-09-27,Minimum order quantity
+9133,Blue Ridge Home Co - Stretch Film,5088,10867,101,default,closedwon,15600,2026-04-19 07:13:20,2026-05-29,
+9134,Copper Pharma - Corrugated,5051,10869,103,default,closedlost,18400,2026-05-17 15:36:59,2026-06-28,Went with incumbent supplier
+9135,Northgate Pharma LLC - Labels,5038,10872,102,default,closedwon,11400,2026-02-11 03:21:03,2026-03-23,
+9136,Bayview Goods - Labels,5066,10879,107,default,closedlost,110700,2026-03-17 01:06:24,2026-04-07,Price
+9137,Pioneer Goods LLC - Mailers,5222,10887,102,default,closedlost,21900,2026-07-20 18:52:55,2026-09-14,Price
+9138,Foxglove Labs Inc - Labels,5247,10890,101,default,closedwon,5700,2026-08-19 00:57:16,2026-10-10,
+9139,Sunrise Naturals Co - Stretch Film,5149,10891,101,default,appointmentscheduled,14500,2026-12-04 20:15:40,2027-02-02,
+9140,Redline Fulfillment LLC - Corrugated,5015,10892,103,default,closedlost,30300,2026-05-29 02:36:45,2026-07-22,Minimum order quantity
+9141,Granite Supply - Corrugated,5344,10900,104,default,closedlost,9400,2026-09-02 03:00:36,2026-10-03,Price
+9142,Oakmont Goods Inc - Stretch Film,5337,10901,104,default,closedlost,29500,2026-09-30 14:57:12,2026-12-09,Went with incumbent supplier
+9143,Silverleaf Pharma Inc - Mailers,5210,10907,102,default,closedlost,26700,2026-05-06 13:22:18,2026-07-13,Minimum order quantity
+9144,Northgate Manufacturing - Labels,5147,10917,101,default,closedwon,27000,2026-05-21 16:47:18,2026-07-24,
+9145,Coastal Pet Co Co - Mailers,5026,10925,102,default,qualifiedtobuy,24400,2026-11-26 00:24:23,2027-01-25,
+9146,Ironwood Coffee Roasters Co - Stretch Film,5320,10940,106,default,closedlost,4100,2026-06-04 15:07:18,2026-08-07,Price
+9147,Pioneer Cosmetics LLC - Corrugated,5329,10941,101,default,closedlost,40900,2026-05-04 11:40:35,2026-07-09,Lead time too long
+9148,Lakeshore Outfitters LLC - Labels,5279,10949,103,default,closedwon,23700,2026-10-25 14:25:52,2026-12-05,
+9149,Coastal Cosmetics Inc - Labels,5028,10962,107,default,closedlost,49400,2026-01-19 22:07:13,2026-03-07,Went with incumbent supplier
+9150,Evergreen Outfitters - Stretch Film,5186,10964,102,default,closedlost,22900,2026-03-07 02:06:54,2026-04-28,Minimum order quantity
+9151,Pioneer Brewing - Corrugated,5258,10968,107,default,contractsent,,2026-10-24 05:30:54,2026-12-23,
+9152,Harbor Pharma - Corrugated,5057,10971,101,default,closedwon,18100,2026-10-10 04:21:07,2026-12-08,
+9153,Evergreen Cosmetics - Void Fill,5177,10974,108,default,closedlost,169100,2026-10-27 07:08:03,2026-11-24,Price
+9154,Maple Outfitters Inc - Mailers,5044,10976,103,default,closedlost,13200,2026-09-05 20:55:49,2026-11-13,Price
+9155,Prairie Outfitters LLC - Labels,5061,10983,108,default,decisionmakerboughtin,55500,2026-11-07 10:12:04,2027-01-06,
+9156,Sunrise Goods - Mailers,5203,10986,101,default,closedwon,46600,2026-05-17 05:28:22,2026-06-27,
+9157,Willow Pharma Inc - Stretch Film,5285,11008,108,default,closedlost,126700,2026-06-30 14:35:18,2026-09-10,No decision
+9158,Riverbend Fulfillment Co - Corrugated,5165,11029,101,default,closedlost,11800,2026-04-09 00:37:50,2026-05-30,Lead time too long
+9159,Summit Outfitters - Mailers,5082,,101,default,closedlost,22000,2026-04-20 16:57:36,2026-06-08,Lead time too long
+9160,Brightwater Bakery LLC - Corrugated,5390,11046,101,default,closedwon,5200,2026-09-14 01:42:38,2026-11-18,
+9161,Evergreen Outfitters - Stretch Film,5186,11048,101,default,presentationscheduled,13000,2026-11-16 05:25:35,2027-01-15,
+9162,Juniper Outfitters - Labels,5054,11051,108,default,closedlost,141500,2026-06-07 12:45:29,2026-06-30,Lead time too long
+9163,Redline Cosmetics - Void Fill,5012,11056,101,default,closedlost,11200,2026-04-22 08:01:48,2026-06-28,Went with incumbent supplier
+9164,Westfield Supply LLC - Corrugated,5275,11068,102,default,closedlost,6000,2026-09-01 17:27:26,2026-09-26,Went with incumbent supplier
+9165,Prairie Foods Co - Corrugated,5299,11073,103,default,appointmentscheduled,,2026-12-09 03:46:27,2027-02-07,
+9166,Ironwood Fulfillment LLC - Stretch Film,5347,11074,101,default,closedlost,21600,2026-05-14 15:32:49,2026-07-19,No decision
+9167,Northgate Pharma LLC - Corrugated,5038,11090,101,default,closedwon,55500,2026-06-26 07:46:05,2026-08-07,
+9168,Juniper Pet Co LLC - Stretch Film,5272,11103,107,default,closedlost,113400,2026-04-10 19:18:56,2026-05-17,Minimum order quantity
+9169,Maple Pet Co LLC - Labels,5260,11104,104,default,closedlost,10900,2026-08-12 14:59:28,2026-09-10,Minimum order quantity
+9170,Clearwater Fulfillment Inc - Void Fill,5335,11107,104,default,closedlost,12400,2026-08-16 10:15:22,2026-09-15,Minimum order quantity
+9171,Redline Fulfillment LLC - Stretch Film,5015,11113,101,default,closedwon,34100,2026-03-01 23:34:33,2026-04-23,
+9172,Riverbend Pet Co LLC - Labels,5242,,107,default,presentationscheduled,145000,2026-11-11 17:27:35,2027-01-10,
+9173,Northgate Brewing - Mailers,5192,11122,103,default,contractsent,2700,2026-10-18 21:59:12,2026-12-17,
+9174,Sunrise Coffee Roasters Co - Mailers,5291,11138,103,default,closedlost,9200,2026-04-17 01:23:48,2026-06-01,Went with incumbent supplier
+9175,Bayview Labs LLC - Labels,5392,11141,101,default,presentationscheduled,16800,2026-11-13 22:34:26,2027-01-12,
+9176,Highland Supply - Labels,5341,11145,107,default,appointmentscheduled,41200,2026-12-14 08:15:41,2027-02-12,
+9177,Cedar Pharma - Labels,5382,11148,101,default,closedwon,22900,2026-10-21 07:55:17,2026-12-03,
+9178,Northgate Pharma LLC - Corrugated,5038,11150,101,default,closedwon,34400,2026-03-18 09:35:03,2026-04-11,
+9179,Pioneer Outfitters - Stretch Film,5025,11152,101,default,closedlost,16600,2026-02-20 01:43:41,2026-04-29,Price
+9180,Cedar Coffee Roasters Co - Void Fill,5322,11168,102,default,closedlost,7600,2026-10-07 10:12:22,2026-12-08,Went with incumbent supplier
+9181,Riverbend Fulfillment Co - Corrugated,5165,11173,103,default,closedlost,16900,2026-05-28 09:12:49,2026-07-11,No decision
+9182,Highland Brewing LLC - Labels,5362,11177,102,default,closedwon,3400,2026-06-02 18:42:25,2026-08-07,
+9183,Northgate Supply LLC - Void Fill,5293,11180,101,default,closedlost,23400,2026-04-11 17:23:52,2026-06-05,Price
+9184,Willow Coffee Roasters LLC - Labels,5231,11186,104,default,closedwon,22200,2026-08-20 19:00:26,2026-10-24,
+9185,Redline Outfitters Inc - Corrugated,5276,11192,107,default,closedwon,48300,2026-11-17 15:16:50,2026-12-15,
+9186,Blue Ridge Goods - Stretch Film,5144,11193,101,default,closedlost,26400,2026-08-11 13:31:47,2026-10-08,Price
+9187,Northgate Labs - Void Fill,5159,11212,107,default,closedwon,126200,2026-05-19 18:26:45,2026-07-22,
+9188,Westfield Home Co - Void Fill,5196,11214,101,default,qualifiedtobuy,,2026-11-29 18:22:34,2027-01-28,
+9189,Evergreen Outfitters - Mailers,5186,11219,103,default,closedlost,11100,2026-05-30 14:08:09,2026-07-17,No decision
+9190,Ironwood Coffee Roasters Co - Void Fill,5320,11221,101,default,contractsent,4500,2026-10-18 05:15:44,2026-12-17,
+9191,Blue Ridge Foods - Stretch Film,5031,11226,103,default,closedlost,11600,2026-09-08 08:36:48,2026-10-21,Lead time too long
+9192,Brightwater Pharma LLC - Void Fill,5357,11228,102,default,closedwon,54500,2026-11-21 22:35:48,2026-12-14,
+9193,Riverbend Outfitters Co - Labels,5376,11239,107,default,closedwon,98900,2026-03-07 08:38:56,2026-04-21,
+9194,Northgate Supply LLC - Void Fill,5293,11240,101,default,closedwon,11900,2026-10-18 12:48:14,2026-11-17,
+9195,Granite Outfitters Inc - Mailers,5356,11246,104,default,closedlost,29600,2026-03-03 14:24:59,2026-05-05,Minimum order quantity
+9196,Redline Outfitters Inc - Mailers,5276,11259,107,default,closedwon,71400,2026-10-22 13:43:01,2026-11-12,
+9197,Prairie Fulfillment LLC - Stretch Film,5006,11261,102,default,closedlost,19100,2026-01-08 02:56:15,2026-02-14,Went with incumbent supplier
+9198,Westfield Cosmetics Inc - Labels,5255,11267,108,default,closedlost,91300,2026-08-11 10:28:05,2026-09-11,No decision
+9199,Granite Naturals LLC - Stretch Film,5268,11271,102,default,closedlost,27900,2026-03-26 10:58:53,2026-05-26,Price
+9200,Silverleaf Manufacturing Inc - Void Fill,5076,11274,102,default,closedlost,64100,2026-10-06 03:20:34,2026-12-03,No decision
+9201,Granite Goods Inc - Corrugated,5089,11275,101,default,closedlost,16700,2026-07-18 10:30:31,2026-09-11,Minimum order quantity
+9202,Coastal Labs LLC - Void Fill,5039,11276,107,default,closedlost,142000,2026-03-31 22:26:22,2026-05-24,Went with incumbent supplier
+9203,Keystone Supply Inc - Mailers,5005,11279,102,default,closedlost,26500,2026-02-04 17:19:02,2026-03-07,No decision
+9204,Riverbend Outfitters Co - Labels,5376,11281,107,default,closedwon,146500,2026-01-28 08:32:21,2026-03-19,
+9205,Coastal Goods - Labels,5097,11288,107,default,closedwon,99600,2026-08-30 20:35:48,2026-11-02,
+9206,Copper Supply LLC - Corrugated,5133,11306,102,default,closedlost,31500,2026-08-13 05:46:30,2026-10-06,Price
+9207,Westfield Manufacturing Co - Corrugated,5178,11307,107,default,closedwon,45000,2026-04-29 11:16:11,2026-05-25,
+9208,Bayview Goods - Void Fill,5066,11310,107,default,closedwon,39100,2026-04-13 09:12:19,2026-06-18,
+9209,Evergreen Foods Inc - Labels,5122,11311,107,default,closedlost,156800,2026-11-04 19:31:01,2026-12-01,Lead time too long
+9210,Coastal Foods LLC - Labels,5232,11314,108,default,closedwon,33400,2026-05-18 01:49:00,2026-06-17,
+9211,Evergreen Home Co - Corrugated,5278,11319,103,default,closedlost,20500,2026-02-14 06:17:44,2026-04-28,Price
+9212,Redline Foods Co - Labels,5119,11331,108,default,closedwon,38100,2026-05-21 04:58:44,2026-07-10,
+9213,Copper Coffee Roasters Inc - Mailers,5282,11336,102,default,closedlost,3300,2026-06-06 02:43:42,2026-07-10,Went with incumbent supplier
+9214,Northgate Pharma LLC - Void Fill,5038,11342,101,default,closedwon,34600,2026-08-19 13:34:49,2026-09-28,
+9215,Blue Ridge Brewing Co - Stretch Film,5020,11351,103,default,closedlost,3800,2026-11-02 20:47:23,2026-12-05,Price
+9216,Bayview Goods - Labels,5066,11354,107,default,closedlost,50600,2026-02-13 02:24:16,2026-04-11,No decision
+9217,Juniper Manufacturing Co - Void Fill,5046,11356,104,default,contractsent,18000,2026-10-20 07:33:30,2026-12-19,
+9218,Prairie Home Co - Corrugated,5157,11362,103,default,closedlost,51600,2026-06-04 20:59:23,2026-07-17,Price
+9219,Highland Supply - Mailers,5341,11379,107,default,closedlost,73500,2026-07-09 23:34:37,2026-09-16,Price
+9220,Highland Logistics Co - Stretch Film,5302,11386,102,default,closedlost,20800,2026-09-08 06:23:08,2026-09-30,Price
+9221,Keystone Bakery LLC - Void Fill,5397,11395,104,default,closedlost,20100,2026-09-19 10:14:03,2026-11-01,Minimum order quantity
+9222,Brightwater Bakery LLC - Stretch Film,5390,11400,101,default,closedwon,7200,2026-08-24 09:12:37,2026-09-17,
+9223,Keystone Labs - Void Fill,5059,11402,102,default,appointmentscheduled,5300,2026-12-15 11:56:26,2027-02-13,
+9224,Silverleaf Pharma Inc - Stretch Film,5210,11408,104,default,contractsent,52000,2026-10-25 13:40:13,2026-12-24,
+9225,Juniper Supply LLC - Mailers,5014,11417,102,default,qualifiedtobuy,18200,2026-12-02 12:34:54,2027-01-31,
+9226,Keystone Pharma - Labels,5253,11431,104,default,closedwon,7200,2026-05-16 08:05:12,2026-06-27,
+9227,Maple Manufacturing Inc - Mailers,5207,11436,107,default,closedlost,14500,2026-05-23 23:45:54,2026-06-15,No decision
+9228,Highland Bakery Inc - Labels,5369,11446,108,default,closedwon,75900,2026-02-23 14:58:13,2026-03-27,
+9229,Coastal Logistics LLC - Corrugated,5096,11448,108,default,closedlost,167800,2026-09-26 01:29:37,2026-10-21,Went with incumbent supplier
+9230,Copper Brewing Inc - Corrugated,5181,11458,101,default,closedlost,18400,2026-03-19 00:53:51,2026-05-19,No decision
+9231,Harbor Coffee Roasters Inc - Mailers,5238,11460,102,default,closedwon,16300,2026-05-23 22:32:17,2026-06-30,
+9232,Willow Naturals - Corrugated,5363,11463,107,default,qualifiedtobuy,48400,2026-12-03 13:52:23,2027-02-01,
+9233,Redline Coffee Roasters Co - Stretch Film,5152,11467,103,default,closedwon,38300,2026-05-14 23:13:08,2026-07-26,
+9234,Blue Ridge Naturals LLC - Corrugated,5017,11470,102,default,presentationscheduled,31400,2026-11-17 16:20:42,2027-01-16,
+9235,Coastal Pet Co Co - Labels,5026,11479,103,default,closedlost,11000,2026-09-18 21:56:21,2026-11-30,Lead time too long
+9236,Brightwater Naturals Co - Void Fill,5277,11490,101,default,presentationscheduled,,2026-11-13 02:10:59,2027-01-12,
+9237,Brightwater Fulfillment LLC - Labels,5313,11493,108,default,closedlost,82900,2026-11-01 13:08:39,2026-12-12,No decision
+9238,Aspen Supply LLC - Labels,5043,11494,101,default,closedlost,57200,2026-05-16 11:10:34,2026-06-19,Lead time too long
+9239,Cedar Pharma - Void Fill,5382,11499,103,default,closedlost,10500,2026-03-22 08:49:27,2026-04-30,Lead time too long
+9240,Copper Fulfillment - Void Fill,5127,11522,108,default,closedlost,91300,2026-03-08 04:12:19,2026-04-27,Lead time too long
+9241,Redline Foods Co - Corrugated,5119,11526,108,default,presentationscheduled,,2026-11-20 22:54:57,2027-01-19,
+9242,Bayview Fulfillment Inc - Void Fill,5136,11527,103,default,closedlost,20900,2026-03-16 10:19:25,2026-04-09,Lead time too long
+9243,Brightwater Foods Co - Mailers,5113,11530,108,default,closedlost,63800,2026-06-20 15:16:47,2026-08-14,Price
+9244,Copper Pharma - Stretch Film,5051,11531,103,default,closedwon,10400,2026-04-03 21:40:07,2026-06-03,
+9245,Willow Pharma Inc - Stretch Film,5285,11534,108,default,closedlost,58600,2026-06-10 10:26:08,2026-08-03,Went with incumbent supplier
+9246,Lakeshore Supply LLC - Corrugated,5091,11542,107,default,closedwon,50500,2026-09-25 01:56:45,2026-11-10,
+9247,Silverleaf Logistics Co - Labels,5213,11544,101,default,closedlost,19200,2026-02-05 06:22:55,2026-02-28,Lead time too long
+9248,Coastal Labs LLC - Labels,5039,11555,107,default,closedwon,61000,2026-02-27 14:54:06,2026-03-27,
+9249,Cedar Brewing Co - Void Fill,5188,11556,107,default,presentationscheduled,98800,2026-11-13 00:33:12,2027-01-12,
+9250,Westfield Manufacturing Co - Corrugated,5178,11570,107,default,closedwon,81500,2026-10-08 22:29:15,2026-11-21,
+9251,Northgate Pharma LLC - Labels,5038,11574,101,default,closedlost,53300,2026-02-21 08:13:21,2026-04-22,Lead time too long
+9252,Maple Cosmetics - Void Fill,5170,11577,101,default,closedwon,28700,2026-04-27 07:12:23,2026-05-31,
+9253,Pioneer Goods LLC - Void Fill,5222,11615,101,default,decisionmakerboughtin,,2026-10-31 05:30:02,2026-12-30,
+9254,Keystone Manufacturing LLC - Mailers,5368,11616,101,default,contractsent,35700,2026-10-28 00:33:24,2026-12-27,
+9255,Bayview Labs LLC - Corrugated,5392,11620,103,default,closedwon,28700,2026-10-09 04:18:29,2026-12-14,
+9256,Ironwood Fulfillment LLC - Corrugated,5347,11630,101,default,closedlost,66200,2026-01-26 21:21:06,2026-02-23,Price
+9257,Westfield Labs Co - Corrugated,5009,11632,102,default,closedwon,37000,2026-07-30 04:18:42,2026-09-17,
+9258,Maple Cosmetics - Stretch Film,5170,11643,102,default,closedwon,49200,2026-03-25 18:01:33,2026-05-03,
+9259,Riverbend Outfitters Co - Labels,5376,11647,107,default,qualifiedtobuy,114900,2026-11-30 20:23:57,2027-01-29,
+9260,Ironwood Bakery Inc - Mailers,5175,11649,101,default,closedwon,51800,2026-08-02 05:42:25,2026-09-16,
+9261,Blue Ridge Goods - Corrugated,5144,11672,102,default,closedlost,17600,2026-07-04 15:28:07,2026-07-26,No decision
+9262,Clearwater Pharma - Corrugated,5125,11676,103,default,closedlost,5600,2026-05-09 21:39:38,2026-06-28,Went with incumbent supplier
+9263,Sunrise Naturals Co - Void Fill,5149,11680,101,default,closedlost,11700,2026-07-14 08:31:04,2026-08-15,Minimum order quantity
+9264,Northgate Supply LLC - Labels,5293,11695,103,default,qualifiedtobuy,23700,2026-11-30 12:51:00,2027-01-29,
+9265,Sunrise Pet Co LLC - Labels,5349,11707,102,default,contractsent,8000,2026-10-21 22:19:30,2026-12-20,
+9266,Harbor Home LLC - Void Fill,5294,11709,104,default,contractsent,8900,2026-10-27 08:48:04,2026-12-26,
+9267,Foxglove Home Inc - Stretch Film,5396,11710,101,default,closedlost,16300,2026-08-09 20:59:26,2026-10-07,Minimum order quantity
+9268,Prairie Foods Co - Stretch Film,5299,11711,101,default,closedlost,2800,2026-02-24 16:09:28,2026-04-18,Went with incumbent supplier
+9269,Riverbend Pet Co LLC - Void Fill,5242,11717,107,default,closedlost,122400,2026-05-06 06:25:54,2026-07-07,Price
+9270,Foxglove Goods Inc - Mailers,5112,11720,102,default,closedlost,1900,2026-07-05 04:05:12,2026-08-03,No decision
+9271,Westfield Coffee Roasters Co - Void Fill,5249,11732,107,default,closedwon,73000,2026-03-10 10:12:17,2026-04-19,
+9272,Foxglove Bakery - Mailers,5111,11744,108,default,closedlost,141100,2026-05-02 06:05:00,2026-06-26,Minimum order quantity
+9273,Bayview Labs LLC - Stretch Film,5392,11750,102,default,closedwon,30300,2026-04-19 02:57:57,2026-05-11,
+9274,Redline Home LLC - Stretch Film,5128,11753,101,default,closedlost,27900,2026-09-27 05:11:35,2026-11-06,Went with incumbent supplier
+9275,Prairie Goods - Labels,5366,11758,104,default,closedwon,20800,2026-03-18 00:57:34,2026-04-15,
+9276,Evergreen Coffee Roasters LLC - Stretch Film,5083,11764,107,default,closedwon,36200,2026-10-22 23:07:18,2026-12-04,
+9277,Pioneer Fulfillment LLC - Mailers,5318,11773,102,default,closedwon,15000,2026-03-27 20:38:32,2026-04-26,
+9278,Granite Coffee Roasters Co - Stretch Film,5182,11780,104,default,appointmentscheduled,7200,2026-12-04 16:51:09,2027-02-02,
+9279,Blue Ridge Foods - Corrugated,5031,11785,101,default,appointmentscheduled,,2026-12-13 15:30:35,2027-02-11,
+9280,Copper Pet Co Inc - Stretch Film,5022,11786,103,default,closedlost,21900,2026-05-16 11:34:50,2026-07-18,Price
+9281,Riverbend Home Inc - Stretch Film,5058,11791,108,default,closedlost,85500,2026-09-22 16:23:15,2026-10-14,Went with incumbent supplier
+9282,Stonebridge Outfitters Inc - Stretch Film,5158,11799,108,default,closedwon,58600,2026-09-07 07:13:42,2026-10-15,
+9283,Maple Coffee Roasters LLC - Void Fill,5146,11800,101,default,presentationscheduled,8300,2026-11-10 01:55:50,2027-01-09,
+9284,Stonebridge Coffee Roasters Co - Stretch Film,5395,11805,101,default,closedlost,8900,2026-06-26 04:07:58,2026-08-11,Price
+9285,Redline Outfitters Inc - Void Fill,5276,11808,107,default,closedwon,57700,2026-07-10 23:32:28,2026-08-07,
+9286,Coastal Cosmetics Inc - Void Fill,5028,11815,107,default,closedwon,200200,2026-04-30 20:21:58,2026-06-06,
+9287,Granite Bakery - Labels,5346,11817,102,default,closedwon,9300,2026-05-09 10:52:39,2026-07-20,
+9288,Riverbend Bakery LLC - Void Fill,5212,11821,107,default,closedlost,212000,2026-07-05 18:52:56,2026-08-14,Went with incumbent supplier
+9289,Highland Supply - Corrugated,5341,11828,107,default,closedwon,74800,2026-02-16 09:57:55,2026-03-13,
+9290,Prairie Pharma Co - Labels,5145,11833,101,default,closedlost,15200,2026-02-14 12:06:17,2026-03-14,Minimum order quantity
+9291,Riverbend Logistics - Void Fill,5100,11834,108,default,closedlost,91600,2026-04-20 20:39:13,2026-05-13,Price
+9292,Willow Naturals - Corrugated,5363,11862,107,default,decisionmakerboughtin,44100,2026-11-06 23:30:07,2027-01-05,
+9293,Riverbend Fulfillment Co - Stretch Film,5165,11867,101,default,qualifiedtobuy,19600,2026-12-02 11:53:04,2027-01-31,
+9294,Aspen Foods - Stretch Film,5399,11875,102,default,closedlost,5000,2026-03-23 21:36:05,2026-05-12,Went with incumbent supplier
+9295,Silverleaf Home Inc - Corrugated,5334,11883,108,default,closedlost,118000,2026-10-01 03:17:42,2026-11-19,Went with incumbent supplier
+9296,Pioneer Home LLC - Stretch Film,5071,11896,101,default,closedlost,26200,2026-09-07 02:12:24,2026-10-29,Went with incumbent supplier
+9297,Aspen Coffee Roasters Co - Corrugated,5123,11899,101,default,closedwon,7500,2026-05-09 17:41:25,2026-06-24,
+9298,Summit Home LLC - Labels,5340,11912,102,default,closedwon,7300,2026-05-23 09:18:49,2026-07-12,
+9299,Westfield Brewing Co - Stretch Film,5257,11921,103,default,closedlost,31700,2026-03-31 04:57:38,2026-05-27,Went with incumbent supplier
+9300,Juniper Cosmetics - Void Fill,5060,11924,108,default,decisionmakerboughtin,65200,2026-11-03 13:11:40,2027-01-02,
+9301,Ironwood Supply - Mailers,5011,11935,107,default,closedwon,35500,2026-04-12 11:56:46,2026-05-11,
+9302,Harbor Naturals Inc - Stretch Film,5173,11940,102,default,closedlost,3600,2026-07-16 09:39:59,2026-08-13,Price
+9303,Keystone Brewing Co - Corrugated,5292,11953,101,default,closedwon,39600,2026-02-25 16:15:42,2026-03-23,
+9304,Coastal Labs LLC - Stretch Film,5039,11955,107,default,decisionmakerboughtin,169800,2026-11-03 12:38:04,2027-01-02,
+9305,Pioneer Fulfillment LLC - Mailers,5318,11959,102,default,closedwon,28900,2026-10-21 17:37:56,2026-12-01,
+9306,Riverbend Bakery LLC - Corrugated,5212,11964,107,default,closedwon,73200,2026-04-21 01:20:09,2026-06-16,
+9307,Keystone Naturals - Void Fill,5267,11979,103,default,closedlost,39600,2026-08-25 18:26:05,2026-10-27,Price
+9308,Oakmont Logistics - Mailers,5354,11982,108,default,closedwon,33100,2026-06-10 17:45:37,2026-08-14,
+9309,Harbor Bakery LLC - Stretch Film,5199,,102,default,closedlost,3700,2026-08-07 10:24:43,2026-10-13,Price
+9310,Coastal Cosmetics Inc - Corrugated,5028,12002,107,default,closedwon,173100,2026-02-10 18:14:47,2026-03-26,
+9311,Evergreen Bakery - Stretch Film,5234,12008,101,default,closedlost,20700,2026-10-16 15:06:02,2026-11-26,Minimum order quantity
+9312,Redline Pharma Inc - Void Fill,5118,12009,101,default,closedwon,33600,2026-05-16 05:49:57,2026-07-05,
+9313,Westfield Coffee Roasters Co - Labels,5249,12024,107,default,closedwon,17200,2026-03-31 20:36:00,2026-05-10,
+9314,Redline Goods - Labels,5288,12025,101,default,closedlost,3500,2026-09-24 07:25:48,2026-11-03,Minimum order quantity
+9315,Bayview Goods - Void Fill,5066,12032,107,default,closedwon,62500,2026-07-17 09:00:20,2026-08-14,
+9316,Northgate Goods Inc - Stretch Film,5321,12034,101,default,contractsent,75400,2026-10-25 20:53:03,2026-12-24,
+9317,Cedar Naturals Inc - Void Fill,5206,12040,108,default,closedlost,73800,2026-04-27 16:22:05,2026-06-28,Lead time too long
+9318,Keystone Home - Corrugated,5069,12043,104,default,closedlost,11200,2026-10-31 11:06:16,2026-11-25,Went with incumbent supplier
+9319,Lakeshore Naturals LLC - Mailers,5179,12051,104,default,closedlost,14200,2026-06-07 13:11:32,2026-08-15,Minimum order quantity
+9320,Ironwood Bakery Inc - Void Fill,5175,12064,101,default,closedwon,46000,2026-11-18 14:18:48,2026-12-14,
+9321,Evergreen Logistics LLC - Mailers,5078,12067,107,default,closedlost,147700,2026-03-24 23:46:56,2026-06-05,Minimum order quantity
+9322,Riverbend Goods - Mailers,5243,12097,104,default,closedlost,7500,2026-08-15 16:12:14,2026-10-15,Price
+9323,Sunrise Goods - Labels,5203,12101,104,default,closedlost,39300,2026-02-21 23:50:48,2026-04-18,Price
+9324,Brightwater Brewing Inc - Labels,5348,12114,103,default,closedlost,15000,2026-09-13 14:10:13,2026-10-14,Price
+9325,Oakmont Brewing - Stretch Film,5371,12118,104,default,closedlost,47600,2026-04-13 08:03:37,2026-05-31,Went with incumbent supplier
+9326,Highland Supply - Stretch Film,5341,12122,107,default,presentationscheduled,56400,2026-11-10 01:21:33,2027-01-09,
+9327,Redline Foods Co - Mailers,5119,12124,108,default,qualifiedtobuy,57800,2026-11-23 15:54:45,2027-01-22,
+9328,Stonebridge Cosmetics Inc - Void Fill,5306,12128,107,default,closedlost,154900,2026-04-04 08:38:03,2026-05-24,Price
+9329,Granite Naturals LLC - Void Fill,5268,12143,103,default,closedlost,23200,2026-06-11 18:27:57,2026-08-16,Went with incumbent supplier
+9330,Clearwater Naturals Inc - Void Fill,5108,12145,108,default,closedwon,44100,2026-09-29 12:45:45,2026-11-11,
+9331,Prairie Cosmetics LLC - Stretch Film,5262,12147,104,default,closedwon,23200,2026-05-20 02:21:16,2026-07-15,
+9332,Cedar Cosmetics Inc - Corrugated,5381,12157,106,default,closedwon,24100,2026-09-09 02:12:25,2026-10-20,
+9333,Evergreen Brewing - Labels,5154,12160,103,default,closedlost,9700,2026-04-06 15:58:40,2026-05-12,Price
+9334,Brightwater Bakery LLC - Corrugated,5390,12161,101,default,closedlost,5800,2026-05-31 20:49:16,2026-07-07,Minimum order quantity
+9335,Harbor Bakery LLC - Corrugated,5199,12167,103,default,closedlost,1700,2026-02-17 11:32:50,2026-04-06,No decision
+9336,Coastal Brewing - Stretch Film,5208,12193,103,default,closedlost,61400,2026-04-29 20:15:18,2026-06-01,Went with incumbent supplier
+9337,Cedar Pharma - Labels,5382,12195,102,default,closedlost,4000,2026-06-04 21:17:32,2026-07-09,Minimum order quantity
+9338,Evergreen Cosmetics - Corrugated,5177,12196,108,default,closedwon,67100,2026-05-25 20:09:19,2026-07-11,
+9339,Highland Pet Co LLC - Labels,5176,12198,108,default,closedlost,83900,2026-01-20 02:54:36,2026-02-21,No decision
+9340,Harbor Cosmetics - Stretch Film,5227,12206,103,default,closedlost,16700,2026-04-22 11:50:01,2026-06-01,Minimum order quantity
+9341,Silverleaf Goods Co - Corrugated,5372,12210,108,default,closedwon,40200,2026-10-09 14:01:49,2026-11-02,
+9342,Oakmont Goods Inc - Stretch Film,5337,12215,103,default,presentationscheduled,,2026-11-20 03:21:04,2027-01-19,
+9343,Harbor Pharma - Stretch Film,5057,12219,102,default,closedlost,16900,2026-03-20 21:46:59,2026-04-14,Minimum order quantity
+9344,Evergreen Brewing - Labels,5154,12238,101,default,closedlost,8500,2026-05-15 10:28:09,2026-06-30,Price
+9345,Foxglove Labs Inc - Mailers,5247,12253,102,default,closedwon,4800,2026-06-29 19:40:03,2026-08-01,
+9346,Sunrise Goods - Stretch Film,5203,12254,101,default,closedlost,11700,2026-03-03 08:58:12,2026-05-09,Lead time too long
+9347,Lakeshore Brewing Inc - Corrugated,5289,12258,108,default,closedlost,17100,2026-03-17 19:31:50,2026-04-11,Minimum order quantity
+9348,Highland Supply - Void Fill,5341,12261,107,default,closedlost,47100,2026-04-11 22:16:04,2026-05-22,Went with incumbent supplier
+9349,Riverbend Pharma LLC - Corrugated,5094,12262,108,default,qualifiedtobuy,36700,2026-11-23 12:42:46,2027-01-22,
+9350,Riverbend Manufacturing - Labels,5124,12266,103,default,closedlost,14100,2026-04-09 19:50:05,2026-06-13,Price
+9351,Keystone Bakery LLC - Mailers,5397,12270,103,default,closedwon,14500,2026-08-14 08:33:22,2026-10-19,
+9352,Cedar Pharma - Mailers,5382,12271,102,default,closedlost,22900,2026-04-05 14:39:25,2026-04-30,Went with incumbent supplier
+9353,Stonebridge Fulfillment LLC - Labels,5037,12276,101,default,closedwon,15600,2026-07-11 07:10:07,2026-09-02,
+9354,Juniper Pet Co LLC - Stretch Film,5272,12281,107,default,closedlost,79400,2026-05-01 00:23:10,2026-07-09,Price
+9355,Bayview Outfitters LLC - Labels,5115,12289,108,default,contractsent,92400,2026-10-21 18:58:53,2026-12-20,
+9356,Harbor Goods - Void Fill,5225,12293,102,default,closedwon,4800,2026-06-12 18:41:37,2026-07-28,
+9357,Clearwater Labs Inc - Labels,5216,12295,102,default,closedlost,10500,2026-03-20 10:05:46,2026-04-12,Went with incumbent supplier
+9358,Clearwater Labs Inc - Stretch Film,5216,12311,103,default,decisionmakerboughtin,30000,2026-11-02 19:19:32,2027-01-01,
+9359,Prairie Fulfillment LLC - Corrugated,5006,12319,102,default,closedlost,21600,2026-09-10 22:44:49,2026-10-20,Price
+9360,Riverbend Pet Co LLC - Mailers,5242,12334,107,default,closedwon,32800,2026-08-25 08:35:16,2026-10-20,
+9361,Pioneer Logistics Inc - Void Fill,5244,12335,108,default,appointmentscheduled,40200,2026-12-13 15:02:22,2027-02-11,
+9362,Copper Fulfillment - Mailers,5127,12339,108,default,closedlost,70600,2026-02-02 02:35:45,2026-02-27,Went with incumbent supplier
+9363,Redline Home LLC - Mailers,5128,12340,104,default,closedwon,35200,2026-06-28 17:42:53,2026-08-22,
+9364,Lakeshore Naturals LLC - Mailers,5179,12342,101,default,closedwon,37700,2026-05-17 08:07:29,2026-07-01,
+9365,Highland Naturals Inc - Mailers,5378,12344,102,default,closedlost,5200,2026-09-11 04:32:57,2026-11-18,Price
+9366,Bayview Outfitters LLC - Corrugated,5115,12348,108,default,closedlost,59900,2026-06-10 03:58:33,2026-08-22,Went with incumbent supplier
+9367,Cedar Bakery Co - Void Fill,5284,12349,101,default,closedlost,13600,2026-10-07 03:00:57,2026-12-02,Went with incumbent supplier
+9368,Sunrise Brewing LLC - Mailers,5079,12364,103,default,closedlost,8300,2026-06-09 04:21:44,2026-07-24,No decision
+9369,Bayview Logistics LLC - Mailers,5030,12377,102,default,closedlost,8300,2026-06-22 09:00:59,2026-08-10,Price
+9370,Sunrise Goods - Stretch Film,5203,12396,101,default,contractsent,24300,2026-10-11 12:59:44,2026-12-10,
+9371,Highland Coffee Roasters LLC - Corrugated,5008,12399,103,default,closedlost,37700,2026-05-06 09:18:54,2026-07-14,No decision
+9372,Clearwater Pet Co - Corrugated,5385,12401,104,default,closedlost,30600,2026-11-16 01:43:43,2026-12-06,No decision
+9373,Riverbend Fulfillment Co - Labels,5165,12405,101,default,closedlost,47500,2026-10-07 16:13:41,2026-11-13,Lead time too long
+9374,Juniper Fulfillment LLC - Labels,5237,12409,104,default,closedlost,2800,2026-03-25 20:06:42,2026-05-20,Went with incumbent supplier
+9375,Keystone Brewing Co - Void Fill,5292,12416,101,default,closedwon,67500,2026-08-23 21:16:40,2026-11-04,
+9376,Oakmont Foods Co - Void Fill,5033,12419,108,default,contractsent,56300,2026-10-16 03:11:46,2026-12-15,
+9377,Oakmont Outfitters - Stretch Film,5180,12441,101,default,qualifiedtobuy,36300,2026-11-27 16:10:57,2027-01-26,
+9378,Summit Foods Inc - Void Fill,5400,12443,101,default,closedlost,12400,2026-09-09 22:19:03,2026-10-06,No decision
+9379,Copper Labs - Labels,5364,12447,101,default,closedlost,13000,2026-05-14 07:12:19,2026-07-01,Price
+9380,Redline Foods Co - Void Fill,5119,12472,108,default,closedlost,33400,2026-10-04 12:18:31,2026-11-07,Price
+9381,Harbor Fulfillment LLC - Void Fill,5063,12474,104,default,closedlost,21600,2026-06-12 10:27:27,2026-07-30,Went with incumbent supplier
+9382,Prairie Naturals - Mailers,5093,12487,108,default,closedlost,89500,2026-04-18 15:45:04,2026-05-26,Went with incumbent supplier
+9383,Cedar Pet Co Co - Corrugated,5085,12489,101,default,closedwon,54800,2026-04-09 10:09:25,2026-05-11,
+9384,Lakeshore Pet Co Co - Corrugated,5239,12499,102,default,closedlost,6800,2026-06-17 03:02:22,2026-08-10,Minimum order quantity
